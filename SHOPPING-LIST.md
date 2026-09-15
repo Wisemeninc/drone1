@@ -204,7 +204,7 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 | 31 | Smoke stopper (XT60 inline) | 1 | $12 | n-Factory.de, AliExpress |
 | | **Subtotal (Solder)** | | **~$196** | |
 
-### **PREMIUM TOTAL: ~$1,591**
+### **PREMIUM TOTAL: ~€1,450**
 
 ---
 
@@ -218,6 +218,7 @@ These are often forgotten but important. All available from Amazon.de or AliExpr
 | Silicone wire assortment (20-28 AWG) | $15 | Motor extensions, custom wiring |
 | Heat shrink tubing assortment | $8 | Insulation, clean builds |
 | Double-sided foam tape (3M VHB) | $8 | Mounting FC, GPS, RX |
+| Remote ID module (DroneTag Mini or Aerobits) | $35-55 | **Mandatory planning for 250g+ DK builds from Jan 2027** (proposed law); power from 5V BEC, ~8g added weight |
 | Battery voltage checker (cell monitor) | $8 | Quick field check without turning on quad |
 | Prop removal tool / 8mm wrench | $5 | Faster prop changes |
 | Small screwdriver set (hex 1.5, 2.0, 2.5mm) | $10 | Frame assembly, motor screws |

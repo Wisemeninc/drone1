@@ -527,6 +527,27 @@ There are two common naming conventions:
 
 ---
 
+## Remote ID Module (Denmark 2027 Requirement)
+
+**Plan for this now — affects every 5" build (500–700g).**
+
+Trafikstyrelsen proposal (post-consultation, expected force 1 Jan 2027) requires Remote ID or equivalent on *all* drones ≥250g (exemption only for club fields/meets).
+
+| Module | Weight | Price | Notes |
+|--------|--------|-------|-------|
+| **DroneTag Mini** | ~6g | €35-45 | Popular, reliable, easy 5V power |
+| **Aerobits** | ~8g | €40-55 | Compact, good range |
+
+**Integration:**
+- Power from any 5V BEC or FC 5V pad (low current draw)
+- Mount with velcro or zip-tie to frame (minimal CG impact)
+- No complex wiring — most are plug-and-play with power only
+- Some Betaflight/iNav setups with ESP32 RX can broadcast via firmware, but dedicated module is recommended for reliability
+
+Weight addition may push marginal builds over category thresholds — account for it in final AUW. See [REGULATIONS.md](./REGULATIONS.md) for latest status (always verify at droneregler.dk).
+
+---
+
 ## Component Interaction Summary
 
 | Component | Affects |

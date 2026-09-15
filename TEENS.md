@@ -64,10 +64,10 @@ Each stage takes weeks to months. **Don't skip stages.** Kids who jump straight 
 | What | Cost | Notes |
 |------|-----:|-------|
 | **DRL Simulator** (Steam) | Free | Official Drone Racing League sim — solid free entry |
-| **FPV Freerider** | ~$5 | Cheapest paid sim, runs on almost any laptop |
-| **Velocidrone** | $20 | The "real" sim — what serious pilots actually use |
-| **Liftoff** | $20 | Best graphics, good freestyle feel |
-| **Game controller** | $25-40 | Any USB game controller works for a start (Xbox/PS pad, etc.) |
+| **FPV Freerider** | €5 | Cheapest paid sim, runs on almost any laptop |
+| **Velocidrone** | €18-20 | The "real" sim — what serious pilots actually use |
+| **Liftoff** | €18-20 | Best graphics, good freestyle feel |
+| **Game controller** | €23-37 | Any USB game controller works for a start (Xbox/PS pad, etc.) |
 
 **Day-one plan:**
 1. Download DRL Simulator (free) on a laptop
@@ -90,7 +90,7 @@ See [VIDEOS.md Section 2 — Simulator](./VIDEOS.md#2-simulator-practice-buy-rad
 
 A **Tiny Whoop** is a 65-75mm ducted micro quadcopter (~25-35g). It bounces off walls, can't hurt people or pets, won't break furniture, and replacement parts cost $3-5. It's the most teen-friendly drone in existence.
 
-**Two paths:**
+**Two paths:** (full shopping links in [SHOPPING-LINKS-EU.md small drones section](./SHOPPING-LINKS-EU.md#small-drones--whoops--cinewhoops-teen--first-time-builds))
 
 ### Path A — Ready-to-Fly Kit (everything included)
 
@@ -98,8 +98,9 @@ If you have nothing yet and want one-box simplicity:
 
 | Kit | Price | Includes | Why |
 |-----|-----:|----------|-----|
-| **BetaFPV Cetus Pro RTF** | $120-150 | Drone + radio + goggles | Most popular teen starter; built-in altitude hold to make first flights forgiving |
-| **BetaFPV Cetus X HD** | $250-300 | Drone + radio + HD goggles | Bigger jump in price but HD video; harder to justify as a first kit |
+| **BetaFPV Cetus Pro RTF** | €110-145 | Drone + radio + goggles | Most popular teen starter; built-in altitude hold to make first flights forgiving |
+| **BetaFPV Cetus X HD** | €230-275 | Drone + radio + HD goggles | Bigger jump in price but HD video; harder to justify as a first kit |
+| **DJI Neo** | €185-230 | Drone + app control | Ultra-safe palm-launch RTF with AI tracking — excellent no-goggles starter (see new links) |
 
 **Honest note:** the cheap radio and goggles in the RTF kits are throwaway — they won't grow with you. You'll replace both within 6-12 months. Good for a "do I like this?" test, not a long-term investment.
 
@@ -109,11 +110,11 @@ If you're confident this is the hobby, skip RTF and buy gear you'll keep:
 
 | Item | Price | Notes |
 |------|-----:|-------|
-| **RadioMaster Pocket (ELRS)** | $65-80 | Real radio — you'll use this for everything, even your 5" build later |
-| **BetaFPV Meteor75 (ELRS) BNF** | $90-110 | Best beginner whoop, durable, great parts support |
-| **Eachine EV800D goggles** | $50-70 | Cheap analog box goggles for whoop |
-| **6× 1S 450mAh batteries + USB charger** | $30-40 | Enough for ~20 minutes of total fly time per charging session |
-| **Total** | **$235-300** | Nothing wasted — everything carries forward to bigger builds |
+| **RadioMaster Pocket (ELRS)** | €60-75 | Real radio — you'll use this for everything, even your 5" build later |
+| **BetaFPV Meteor75 (ELRS) BNF** | €85-100 | Best beginner whoop, durable, great parts support |
+| **Eachine EV800D goggles** | €45-65 | Cheap analog box goggles for whoop |
+| **6× 1S 450mAh batteries + USB charger** | €28-37 | Enough for ~20 minutes of total fly time per charging session |
+| **Total** | **€220-275** | Nothing wasted — everything carries forward to bigger builds |
 
 **This is the path most experienced pilots wish they had taken.** You spend a bit more up front but never re-buy.
 
@@ -138,16 +139,17 @@ A whoop session = 5-10 short flights of 2-3 minutes each. You'll fly more in one
 
 ### Outdoor micros that bridge whoop → 5"
 
-These are 75mm-100mm quads with more power than indoor whoops, designed for outdoor flight in light wind:
+These are 75mm-100mm quads with more power than indoor whoops, designed for outdoor flight in light wind (full links in [SHOPPING-LINKS-EU.md](./SHOPPING-LINKS-EU.md#small-drones--whoops--cinewhoops-teen--first-time-builds)):
 
 | Drone | Size | Price | Notes |
 |-------|-----:|------:|-------|
-| **BetaFPV Pavo20 (DJI O3 / O4 Lite)** | 2" | $200-260 | Light outdoor cinewhoop, HD goggles compatible if you have DJI |
-| **Happymodel Mobula7 1S/2S** | 75mm | $80-100 | Whoop-sized but flies outdoors in calm conditions |
-| **BetaFPV Meteor85 (analog)** | 85mm | $90-110 | Brushless outdoor micro, more power than the Meteor75 |
-| **Emax TinyHawk III** | 75mm | $80-100 | Tough, intended for indoor AND outdoor |
+| **BetaFPV Pavo20 (DJI O3 / O4 Lite)** | 2" | €185-240 | Light outdoor cinewhoop, HD goggles compatible if you have DJI |
+| **Happymodel Mobula7/8** | 75-85mm | €75-120 | Whoop-sized but flies outdoors in calm conditions |
+| **BetaFPV Meteor85 (analog/ELRS)** | 85mm | €85-110 | Brushless outdoor micro, more power than the Meteor75 |
+| **Emax TinyHawk 4 / III** | 75-100mm | €85-130 | Very tough indoor/outdoor whoop |
+| **DJI Neo** (alternative) | RTF | €185-230 | Palm-launch cinematic option — see Stage 1 |
 
-**Recommended:** If you already bought the Meteor75 from Stage 1, fly it outdoors on calm days first. When you outgrow it, the Meteor85 or a 3" cinewhoop is the natural next step.
+**Recommended:** Start with Meteor75/85 outdoors on calm days. Upgrade to Pavo20 cinewhoop or 3" for HD video. All sub-250g friendly for simpler DK rules.
 
 ### What changes outdoors
 
@@ -185,16 +187,16 @@ This stage takes 2-3 months of casual repair and tinkering. By the end you'll kn
 - How to set up flight modes (angle, horizon, acro)
 - How to read battery voltage and know when to land
 
-### Tools you'll need (~$80 total)
+### Tools you'll need (~€75 total)
 
 | Tool | Price | Why |
 |------|-----:|-----|
-| **Pinecil V2 soldering iron** | $30 | Tiny, USB-C powered, perfect entry iron |
-| **Solder wire (60/40 leaded, 0.8mm)** | $8 | Easier to learn than lead-free |
-| **Flux paste** | $5 | Makes soldering 10× easier |
-| **Hex drivers (1.5mm, 2.0mm, 2.5mm)** | $10 | All FPV frame screws |
-| **Side cutters + tweezers** | $15 | Trim wires, hold parts |
-| **LiPo charging bag** | $10 | Fire safety, mandatory |
+| **Pinecil V2 soldering iron** | €28 | Tiny, USB-C powered, perfect entry iron |
+| **Solder wire (60/40 leaded, 0.8mm)** | €7 | Easier to learn than lead-free |
+| **Flux paste** | €5 | Makes soldering 10× easier |
+| **Hex drivers (1.5mm, 2.0mm, 2.5mm)** | €9 | All FPV frame screws |
+| **Side cutters + tweezers** | €14 | Trim wires, hold parts |
+| **LiPo charging bag** | €9 | Fire safety, mandatory |
 
 > **Soldering must be supervised by an adult until you're 14-15.** The iron is 350°C — that's a serious burn. Set up a dedicated table, use a stand, and never leave it powered on unattended.
 
@@ -372,18 +374,18 @@ Real STEM skills, not toy-level:
 - **Regulations** — drone law is real aviation law; learning it is genuinely educational
 - **Project management** — building a drone is a 20-step project requiring planning, parts sourcing, and patience
 
-### Cost reality
+### Cost reality (all €)
 
 | Stage | Cumulative spend | Time investment |
 |-------|----------------:|----------------|
-| Stage 0 (sim) | $0-25 | 1-2 weeks |
-| Stage 1 (whoop kit) | $120-300 | 1-3 months |
-| Stage 2 (outdoor micro) | $200-350 (or already covered) | 2-6 months |
-| Stage 3 (repair tools) | +$80 | 2-4 months |
-| Stage 4 (first build) | +$300-400 incremental | 4-12 months |
-| Stage 5 (clubs, racing) | $50-200/year | ongoing |
+| Stage 0 (sim) | €0-23 | 1-2 weeks |
+| Stage 1 (whoop kit) | €110-275 | 1-3 months |
+| Stage 2 (outdoor micro) | €185-260 (or already covered) | 2-6 months |
+| Stage 3 (repair tools) | +€75 | 2-4 months |
+| Stage 4 (first build) | +€280-370 incremental | 4-12 months |
+| Stage 5 (clubs, racing) | €45-185/year | ongoing |
 
-Realistic total to a complete kit and first real build: **$700-1000 over 12-18 months.** Most teens never get to Stage 4. That's fine — Stages 1-3 are a complete hobby on their own.
+Realistic total to a complete kit and first real build: **€650-950 over 12-18 months.** Most teens never get to Stage 4. That's fine — Stages 1-3 are a complete hobby on their own.
 
 ### The Danish legal requirement for under-15s
 
@@ -432,36 +434,36 @@ The sweet spot is:
 
 ## Budget Reality (3 Tiers)
 
-Honest cost ranges for parent-sponsored entry, current 2026 prices:
+Honest cost ranges for parent-sponsored entry, current 2026 prices (all in €):
 
-### "Just Trying It" — $50-150 total
+### "Just Trying It" — €50-140 total
 
 - Free simulator on existing laptop
-- Optional: cheap USB game controller ($25)
-- Optional: BetaFPV Cetus Pro RTF ($120-150) — drone + radio + goggles in one box
+- Optional: cheap USB game controller (€23)
+- Optional: BetaFPV Cetus Pro RTF (€110-145) — drone + radio + goggles in one box
 
 Outcome: Kid finds out if they actually like the hobby with minimal investment.
 
-### "Real Starter" — $250-350 total
+### "Real Starter" — €220-275 total
 
-- RadioMaster Pocket radio (ELRS) — $65-80
-- BetaFPV Meteor75 BNF (ELRS) — $90-110
-- Eachine EV800D analog goggles — $50-70
-- 6× 1S batteries + USB charger — $30-40
-- LiPo safety bag — $10
+- RadioMaster Pocket radio (ELRS) — €60-75
+- BetaFPV Meteor75 BNF (ELRS) — €85-100
+- Eachine EV800D analog goggles — €45-65
+- 6× 1S batteries + USB charger — €28-37
+- LiPo safety bag — €9
 
 Outcome: Real gear that survives Stage 1-2 and carries forward into a future 5" build. **Recommended starting point.**
 
-### "Committed Builder" — $700-1000 total over 12 months
+### "Committed Builder" — €650-950 total over 12 months
 
 - All of the above
-- Soldering tools ($80)
-- 5" budget build parts ($300-400)
-- Extra batteries, props, repair parts ($100-150)
+- Soldering tools (€75)
+- 5" budget build parts (€280-370)
+- Extra batteries, props, repair parts (€90-140)
 
 Outcome: A complete builder with real skills, a 5" outdoor quad, and the foundation to take the hobby anywhere — racing, cinematic, long-range, autonomous, professional.
 
-> See [BUDGET-TIERS.md](./BUDGET-TIERS.md) for the full adult-build pricing structure.
+> See [BUDGET-TIERS.md](./BUDGET-TIERS.md) (now €-based) for the full adult-build pricing structure.
 
 ---
 

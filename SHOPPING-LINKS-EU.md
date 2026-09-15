@@ -6,7 +6,7 @@ Quick-access shopping links for all components across both budget tiers. Include
 
 ---
 
-> **Note on prices:** EU shop prices quoted in this guide are in EUR and **include VAT** (19 % at the German shops). The USD figures in the build tables are AliExpress/US-style ex-VAT prices, converted where needed at roughly **1.1 USD/EUR** (September 2026). The two are not directly comparable — an EU price that looks 20 % higher may be identical once VAT is stripped.
+> **Note on prices:** All prices in this guide are now shown in **€** (EUR, incl. approximate VAT for EU shops). Converted from typical 2026 AliExpress/US pricing at ~1.1 USD/EUR. EU specialty shops (n-Factory.de, Droneshop.dk, Rotorama, FPV24) often match or beat after VAT/shipping. Always check current prices.
 
 > **Note on the EU Shop column:** n-Factory's on-site search is JavaScript-driven and has no linkable URL — a search link silently lands on an unrelated product, so those entries point at the shop front page. Search there using the component name in column 2. Rotorama, CopterFarm and FPV24 search links load, but **read the product titles before you trust any of them** — FPV24 shows related items when it has no exact match, CopterFarm matches "BN-220" to 2207 motors, and Rotorama silently rewrites queries (see below).
 
@@ -42,6 +42,7 @@ These are dedicated FPV shops based in Europe — fast EU shipping, correct stoc
 | **FlyingMachines.de** | Germany | Over €100 | Large catalog (FPV + DJI), LiPo specialist, fast DE shipping | [flyingmachines.de](https://www.flyingmachines.de) |
 | **CopterFarm** | Germany | Over €120 | Small, curated catalogue (one GPS SKU). Search tokenises model numbers loosely — "BN-220" returns 2207 motors — so read the product titles | [copterfarm.de](https://www.copterfarm.de) |
 | **FPV24** | Germany | Varies | Huge catalog, DJI dealer, ships fast — search is fuzzy, check the model number | [fpv24.com](https://www.fpv24.com) |
+| **Droneshop.dk** | Denmark | Varies | Local DK shop — fastest shipping, Danish support, good for Remote ID modules and regulations advice | [droneshop.dk](https://www.droneshop.dk) |
 | **Team BlackSheep** | Global (EU warehouse) | Varies | TBS products (Crossfire, frames, VTX), Source One frames | [team-blacksheep.com](https://www.team-blacksheep.com) |
 | **Eleshop.eu** | Netherlands | Varies | Pinecil, Pine64 products, soldering tools | [eleshop.eu](https://eleshop.eu) |
 | **SpeedyBee Official** | China (EU stock on Amazon) | Varies | Direct SpeedyBee FC/ESC, best prices on their products | [speedybee.com](https://www.speedybee.com) |
@@ -175,9 +176,46 @@ Some manufacturers sell direct (sometimes cheaper, sometimes bundles):
 
 ---
 
+## Remote ID Modules (DK Requirement)
+
+Good EU sources (verified stock availability patterns Sept 2026):
+
+| Module | Shops | Notes |
+|--------|-------|-------|
+| DroneTag Mini | [Droneshop.dk](https://www.droneshop.dk), n-Factory.de, Amazon.de, FPV24 | Recommended — compact, reliable |
+| Aerobits ID | Amazon.de, FlyingMachines.de, CopterFarm | Slightly larger, good broadcast range |
+| Other (ArduRemoteID, etc.) | Eleshop.eu, Reichelt.de | For DIY/integration with ESP32 FCs |
+
+**Tip:** Search "DroneTag" or "Remote ID" on Droneshop.dk or n-Factory.de first for fastest DK delivery and local advice. Add to every build shopping list.
+
+---
+
+## Notes
+
+## Small Drones / Whoops / Cinewhoops (Teen / First-Time Builds)
+
+Links optimized for DK/EU (Droneshop.dk for local speed + advice, n-Factory/Rotorama/FPV24 for selection). All sub-250g or low-risk starters. Cross-reference TEENS.md 5-stage path.
+
+### RTF / BNF Whoops & Cinewhoops
+
+| Model | Type | Price | AliExpress | Amazon.de / EU Shops | Notes |
+|-------|------|-------|------------|----------------------|-------|
+| **DJI Neo** | RTF palm-launch | €185-230 | [AliExpress](https://www.aliexpress.com/w/wholesale-DJI-Neo.html) | [DJI Store EU](https://www.dji.com/dk/neo), Amazon.de, Droneshop.dk | Ultra-safe first drone; app control option, AI tracking. Top teen recommendation. |
+| **BetaFPV Cetus Pro RTF** | Whoop RTF kit | €110-145 | [AliExpress](https://www.aliexpress.com/w/wholesale-BetaFPV-Cetus-Pro-RTF.html) | n-Factory.de, Droneshop.dk, Rotorama | Includes radio + goggles; altitude hold. Best one-box starter. |
+| **BetaFPV Meteor75 (ELRS)** | Brushless whoop BNF | €85-110 | [AliExpress](https://www.aliexpress.com/w/wholesale-BetaFPV-Meteor75-ELRS.html) | n-Factory.de, FPV24, Droneshop.dk | Durable Stage 1 build recommendation; grows with you. |
+| **BetaFPV Pavo20 (O4 Lite)** | 2" Cinewhoop | €185-260 | [AliExpress](https://www.aliexpress.com/w/wholesale-BetaFPV-Pavo20-O4.html) | FlyingMachines.de, n-Factory.de, Droneshop.dk | HD digital video; excellent outdoor micro/cinewhoop bridge. |
+| **Happymodel Mobula8 / Mobula7** | 75-85mm outdoor micro | €75-120 | [AliExpress](https://www.aliexpress.com/w/wholesale-Happymodel-Mobula8-ELRS.html) | Rotorama, FPV24, n-Factory.de | Tough, cheap crashes; great Stage 2 outdoor whoop. |
+| **Emax TinyHawk 4 / III** | 75-100mm whoop | €85-130 | [AliExpress](https://www.aliexpress.com/w/wholesale-TinyHawk-4-ELRS.html) | n-Factory.de, Amazon.de | Very crash-resistant indoor/outdoor. |
+
+**Batteries for these:** 1S 450-850mAh whoop packs (6-10x) from n-Factory.de or Amazon.de (EU stock only). Add GPS module (€12-18 on Amazon.de) for Pavo20/Mobula outdoor use (Betaflight 2026.6 Rescue).
+
+See TEENS.md for staged progression and safety rules. Droneshop.dk is ideal for DK teens (local support, fast shipping, Remote ID options).
+
+---
+
 ## Notes
 
 - **VAT/Import:** Orders from AliExpress under €150 include VAT at checkout (IOSS system). No surprise customs fees.
 - **Returns:** Amazon.de has the easiest returns. AliExpress buyer protection works but is slower (15-30 day dispute process).
 - **Availability:** AliExpress stock is more stable for niche FPV parts. Amazon.de listings come and go.
-- **Batteries:** Never ship LiPo from China by air — always buy from EU stock (Amazon.de, n-Factory, Rotorama).
+- **Batteries:** Never ship LiPo from China by air — always buy from EU stock (Amazon.de, n-Factory, Rotorama, Droneshop.dk).

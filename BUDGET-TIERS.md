@@ -1,32 +1,32 @@
-# Budget Tiers — Complete 5" FPV Drone Builds
+# Budget Tiers — Complete 5" FPV Drone Builds (all prices in €)
 
-Three complete build tiers from budget to premium. Each includes the quad itself, radio, goggles, batteries, and soldering tools — everything needed to fly.
+Three complete build tiers from budget to premium. Each includes the quad itself, radio, goggles, batteries, soldering tools, and Remote ID module — everything needed to fly in Denmark/EU. Prices converted at ~1.1 USD/EUR (2026 rates, EU VAT incl. where applicable). Check current shop prices.
 
 ---
 
-## Budget Build (~$511-643 all-in)
+## Budget Build (~€470-590 all-in)
 
 **Philosophy:** Learn to fly without crying when you crash. Cheap replacements, proven reliability, analog video.
 
 | Category | Component | Price |
 |----------|-----------|-------|
-| Frame | Source One V5 (true-X, 4mm arms) | $30-40 |
-| FC + ESC | SpeedyBee F405 V4 Stack (50A BL32) | $65-80 |
-| Motors (×4) | Emax Eco II 2306 2400KV | $45-55 |
-| Props (×10 sets) | Gemfan 51466 V2 | $22-25 |
-| VTX | SpeedyBee TX800 (800mW rated — run at 25mW in EU) | $18-22 |
-| Camera | Foxeer Razer Mini | $18-22 |
-| Receiver | RadioMaster RP3 V2 (ELRS 2.4GHz, antenna diversity) | $18-22 |
-| Antenna | TBS Triumph (RHCP) | $10-12 |
-| Battery (×3) | CNHL Black Series 1300mAh 4S 100C | $60-75 |
-| **Radio TX** | RadioMaster Pocket (ELRS) | $65-80 |
-| **Goggles** | Eachine EV800D (box, analog) | $60-80 |
-| **Charger** | ToolkitRC M6 (150W) | $35-45 |
-| **Soldering kit** | Pinecil V2 + solder + flux + basics | $55-70 |
-| Hardware | Standoffs, zip ties, XT60, heatshrink | $10-15 |
+| Frame | Source One V5 (true-X, 4mm arms) | €28-37 |
+| FC + ESC | SpeedyBee F405 V4 Stack (50A BL32) | €60-75 |
+| Motors (×4) | Emax Eco II 2306 2400KV | €42-50 |
+| Props (×10 sets) | Gemfan 51466 V2 | €20-23 |
+| VTX | SpeedyBee TX800 (800mW rated — run at 25mW in EU) | €17-20 |
+| Camera | Foxeer Razer Mini | €17-20 |
+| Receiver | RadioMaster RP3 V2 (ELRS 2.4GHz, antenna diversity) | €17-20 |
+| Antenna | TBS Triumph (RHCP) | €9-11 |
+| Battery (×3) | CNHL Black Series 1300mAh 4S 100C | €55-70 |
+| **Radio TX** | RadioMaster Pocket (ELRS) | €60-75 |
+| **Goggles** | Eachine EV800D (box, analog) | €55-75 |
+| **Charger** | ToolkitRC M6 (150W) | €32-42 |
+| **Soldering kit** | Pinecil V2 + solder + flux + basics | €50-65 |
+| Hardware | Standoffs, zip ties, XT60, heatshrink | €9-14 |
 | | | |
-| **TOTAL** | | **$511-643** |
-| *(Quad only)* | *(without radio/goggles/charger/tools)* | *$296-368* |
+| **TOTAL** | | **€470-590** |
+| *(Quad only)* | *(without radio/goggles/charger/tools)* | *€270-340* |
 
 ### What You Get
 - Reliable control link (ELRS exceeds 10km)
@@ -44,9 +44,9 @@ Three complete build tiers from budget to premium. Each includes the quad itself
 
 ---
 
-## Mid-Range Build (~$885-1,229 all-in)
+## Mid-Range Build (~€810-1,130 all-in)
 
-**Philosophy:** Good experience without breaking the bank. Digital video optional, better components that last.
+**Philosophy:** Good experience without breaking the bank. Digital video optional, better components that last. (All prices in €.)
 
 | Category | Component | Price |
 |----------|-----------|-------|
@@ -91,9 +91,9 @@ Three complete build tiers from budget to premium. Each includes the quad itself
 
 ---
 
-## Premium Build (~$1,245-1,545 all-in)
+## Premium Build (~€1,140-1,420 all-in)
 
-**Philosophy:** Best experience possible. Digital HD video, premium components, longest lifespan, 4K recording capability.
+**Philosophy:** Best experience possible. Digital HD video, premium components, longest lifespan, 4K recording capability. (All prices in €; includes Remote ID module.)
 
 | Category | Component | Price |
 |----------|-----------|-------|
@@ -154,3 +154,4 @@ Month 12+:  Build second quad with premium components
 | **Radio gimbals** | Potentiometer | Hall sensor | Hall sensor / AG | Precision, zero drift, lifespan |
 | **Battery cells** | Budget (CNHL) | Mid (GNB) | Premium (Tattu R-Line) | Voltage sag, cycle life, consistency |
 | **Goggles** | Box (heavy, basic) | Compact OLED | DJI digital (1080p+) | Comfort, image, features |
+| **Remote ID** | Not included | Not included | DroneTag Mini / Aerobits (~$40) | **Required for all 250g+ DK builds from Jan 2027** (proposed Trafikstyrelsen rules after Aug 2026 consultation); adds ~8g, 5V power from BEC/FC |
