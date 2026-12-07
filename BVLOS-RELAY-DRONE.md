@@ -4,7 +4,7 @@ How to build a drone that **relays video and control signals** to another drone 
 
 A relay drone is a flying signal repeater. It loiters at altitude between the operator and the mission drone, bypassing terrain, buildings, and the curvature of the Earth that would otherwise block direct RF.
 
-> **Heads up — legal reality first.** In the EU under EASA, BVLOS flight requires either the **Specific** category with an operational authorisation (or PDRA/STS) or the **Certified** category. You cannot legally fly BVLOS as a hobbyist under the Open category. See [REGULATIONS.md](./REGULATIONS.md) and the [Regulatory](#regulatory) section below before building anything.
+> **Heads up — legal reality first.** EU BVLOS operations fall outside Open and require the applicable Specific-category authorisation, standard-scenario declaration or LUC privilege, or the Certified-category route. See [REGULATIONS.md](./REGULATIONS.md) and [Regulatory](#regulatory) before planning flight tests.
 
 ---
 
@@ -37,11 +37,11 @@ d_km ≈ 3.57 × (√h1 + √h2)        where h is antenna height in meters
 | Operator height | Drone height | Horizon distance |
 |----------------:|-------------:|-----------------:|
 | 2 m | 50 m | ~30 km |
-| 2 m | 120 m (EU limit) | ~44 km |
+| 2 m | 120 m | ~44 km |
 | 2 m | 400 m | ~76 km |
 | 2 m | 500 m (relay) | ~85 km |
 
-A relay drone parked at **300–500 m AGL** dramatically extends radio horizon for *both* legs of the link. The mission drone can fly low (terrain following, urban canyons) and still maintain a link via the relay overhead.
+The 300–500 m examples illustrate geometric radio horizon. A test at those heights needs the applicable approval in advance. Even a lower test must meet the local geo-zone limits and the conditions for the operation.
 
 ### The two legs
 
@@ -60,15 +60,15 @@ The two legs **must use different frequencies** or be time-division multiplexed;
 ## System Architecture
 
 ```
-┌──────────────────┐   915 MHz / 2.4 GHz   ┌──────────────────┐
+┌──────────────────┐       RF leg A      ┌──────────────────┐
 │   Ground Station │ ◄───────────────────► │   Relay Drone    │
-│   (operator)     │     MAVLink + video   │   @ 400m AGL     │
+│   (operator)     │     MAVLink + video   │  approved height │
 │   - Mission      │                       │   - SBC          │
 │     Planner      │                       │   - 2× radios    │
 │   - QGC          │                       │   - Loiter loop  │
 └──────────────────┘                       └────────┬─────────┘
                                                     │
-                                            5.8 GHz / 1.2 GHz
+                                                 RF leg B
                                                     │
                                            ┌────────▼─────────┐
                                            │  Mission Drone   │
@@ -82,7 +82,7 @@ Components:
 | Block | Function | Typical Hardware |
 |-------|----------|------------------|
 | Ground Station | Operator UI, mission planning | Laptop + telemetry radio |
-| Long-range uplink | Operator ↔ relay link | Doodle Labs Helix, RFD900x, Microhard |
+| Long-range uplink | Operator ↔ relay link | Region-appropriate IP radio or serial telemetry modem |
 | Relay airframe | Carry payload, loiter high | Fixed-wing or large multirotor |
 | Relay SBC | IP forwarding / MAVLink routing | Raspberry Pi CM4, Jetson Orin Nano |
 | Short-range downlink | Relay ↔ mission link | 5.8 GHz mesh or P2P radio |
@@ -94,7 +94,7 @@ Components:
 
 ### Why fixed-wing is preferred for the relay
 
-The relay needs to **loiter for hours**, ideally over a single point. Multirotors burn 200–400 W just hovering; fixed-wings need only 80–150 W in slow cruise. A 2 kg fixed-wing on 10 Ah of LiPo can fly 90+ minutes; the same energy in a quad gives 20 minutes.
+Fixed-wings generally draw less propulsion power in slow cruise than multirotors draw in hover. Using the figures below, 216 Wh supplies **37–65 min** at 200–350 W for multirotor propulsion alone, before payload draw and reserve. The fixed-wing estimate includes relay electronics.
 
 **Recommended fixed-wing platforms:**
 
@@ -138,23 +138,22 @@ A single product family handles both legs of the link via mesh routing. Cleanest
 
 ### Option B — Dual-Radio Bridge (DIY-friendly)
 
-Two independent radios on different bands, bridged by an SBC. More wiring, but you can use cheaper consumer-grade radios.
+Two independent radios bridged by an SBC. Use the interface appropriate to the radios and verify spectrum conditions for each leg.
 
 ```
-[Operator] ── 900 MHz ── [RFD900x #1] ── UART ── [Raspberry Pi] ── UART ── [RFD900x #2] ── 868 MHz ── [Mission]
-                                                       │
-                                                  IP forwarding
-                                                  / MAVLink routing
+[Operator] ── RF leg A ── [Radio A] ── [SBC] ── [Radio B] ── RF leg B ── [Mission]
+                                        │
+                              IP or serial telemetry
 ```
 
-Common radio choices for the legs:
+Common radio choices for the legs. RFDesign’s SiK modems carry serial telemetry. Use IP radios for native IP forwarding. Radio range figures are link estimates and depend on the exact hardware, settings and conditions.
 
 | Radio | Band | Range | Use case |
 |-------|------|------:|----------|
-| RFD900x / RFD900x-US ([RFDesign](https://store.rfdesign.com.au/)) | 868/915 MHz | 40+ km | Telemetry workhorse, EU 868 variant |
-| RFD868x ([RFDesign](https://store.rfdesign.com.au/)) | 868 MHz | 40+ km | EU-legal long-range telemetry |
-| [TBS Crossfire](https://www.team-blacksheep.com/products/prod:crossfire_tx) | 868/915 MHz | 40+ km | Control link, low latency |
-| [ExpressLRS (ELRS) 868/915](https://www.expresslrs.org/) | 868/915 MHz, 2.4 GHz | 30+ km | Open-source control link |
+| [RFD900x / RFD900x-US](https://rfdesign.com.au/modems/) | 902–928 MHz | Manufacturer line-of-sight figure depends on settings | US-band serial SiK telemetry. Outside Danish licence-free FPV conditions at the reference settings. |
+| [RFD868x-EU](https://rfdesign.com.au/modems/) | EU-locked 869 MHz channels | Depends on settings and conditions | Region-specific certified serial SiK modem. The unlocked RFD868x is a separate variant. |
+| [TBS Crossfire](https://www.team-blacksheep.com/products/prod:crossfire_tx) | 868/915 MHz | Configuration-dependent | Control link. Match the exact regional variant to local conditions. |
+| [ExpressLRS (ELRS)](https://www.expresslrs.org/) | 868/915 MHz or 2.4 GHz, hardware-dependent | Packet-rate-specific distance records | Control link. Use compatible hardware and verify the regional domain and spectrum conditions. |
 | Dragon Link Advanced ([RCGroups thread](https://www.rcgroups.com/forums/showthread.php?2557039-Dragon-Link-Advanced-Bi-Directional-Long-Range-UHF)) | 433/915 MHz | 40+ km | Long-range UHF control |
 | [Ubiquiti Bullet AC / Rocket M](https://store.ui.com/us/en/category/wireless-airmax-5ghz) | 2.4/5 GHz | Variable | Cheap IP backhaul, repurposed |
 
@@ -162,7 +161,7 @@ For video specifically:
 
 | Product | Use | Notes |
 |---------|-----|-------|
-| [DJI O4 Air Unit Pro](https://www.dji.com/) | Digital FPV video | 20+ km claimed, EU module limits apply (search "O4 Air Unit" on dji.com) |
+| [DJI O4 Air Unit Pro](https://www.dji.com/o4-air-unit/specs) | Digital FPV video | DJI quotes 8 km CE / 15 km FCC with Goggles 3/N3 in unobstructed, interference-free tests. |
 | [Walksnail Avatar HD](https://caddxfpv.com/) | Digital FPV video | Open-ish, repeater-friendly (search "Walksnail" on caddxfpv.com) |
 | [HDZero](https://www.hd-zero.com/) | Digital FPV video | Low latency, line-of-sight |
 | Analog 5.8 GHz VTX + RX | Legacy video | Easy to repeat, very tolerant |
@@ -294,13 +293,13 @@ For mesh radios from Doodle Labs, Microhard, etc., the routing is built into the
 
 ### Failsafe logic
 
-The SBC should run a watchdog:
+Validate loss-of-link detection for each command-and-control (C2) path and the procedure for losing both paths:
 
-- If leg A (operator link) goes down for > 5 s → start orbit around current GPS, hold altitude
-- If leg B (mission link) goes down for > 5 s → notify operator via leg A, optionally climb 100 m
-- If both legs go down for > 30 s → return to home
+- Loss of leg A: verify how both aircraft enter the approved contingency and stay within the operating volume.
+- Loss of leg B: verify detection and how the failure is reported when the operator link is available.
+- Loss of both legs: use the operation’s approved procedure, with any return or altitude change kept within containment, terrain and airspace limits.
 
-Implement with [`systemd` timers](https://systemd.io/) + small Python script monitoring MAVLink heartbeat counters.
+A [MAVLink heartbeat](https://mavlink.io/en/services/heartbeat.html) indicates component presence. Validate actual C2 availability separately and derive thresholds and actions from the operation’s safety assessment.
 
 ### Ground station software
 
@@ -323,7 +322,7 @@ Implement with [`systemd` timers](https://systemd.io/) + small Python script mon
 | Propulsion (fixed-wing cruise) | 80–150 W |
 | Propulsion (multirotor hover, 2 kg) | 200–350 W |
 
-For a fixed-wing relay carrying ~300 g of payload, a 6S 10 Ah Li-Ion pack (≈ 850 g, 220 Wh) yields ~90 minutes endurance.
+A 6S 10 Ah Li-ion pack is **216 Wh nominal** (6 × 3.6 V × 10 Ah). The fixed-wing example draws **88–175 W** with one radio option and the SBC, giving **74–147 min** on paper before reserve. A 90-minute target needs an average of at most **144 W** before reserve or about **115 W** with 20% of nominal energy reserved. Use the actual pack mass and measured usable energy for the flight test.
 
 **Solar augmentation** is feasible on > 2 m wingspan platforms — see [Skydweller Aero](https://www.skydweller.aero/) (persistent solar UAV) and DIY projects on [DIY Drones](https://diydrones.com/).
 
@@ -333,64 +332,66 @@ For a fixed-wing relay carrying ~300 g of payload, a 6S 10 Ah Li-Ion pack (≈ 8
 
 ## Regulatory
 
-> **Critical**: BVLOS is regulated. Doing it without authorisation in the EU is a serious offence and uninsurable. The rules below are entry points — talk to your national CAA before flying.
+> **Critical:** Confirm the operating category, geo-zone limits, permissions and liability cover for both aircraft before flight. Discuss the proposed operation with the national aviation authority.
 
 ### EU / EASA (covers Denmark, Germany, France, etc.)
 
 | Category | BVLOS allowed? | Notes |
 |----------|----------------|-------|
-| [Open](https://www.easa.europa.eu/en/domains/civil-drones-rpas/specific-category-civil-drones) | **No** | <120 m AGL, VLOS only, hobby/light commercial |
-| [Specific](https://www.easa.europa.eu/en/domains/civil-drones-rpas/specific-category-civil-drones) | **Yes**, with SORA + operational authorisation | The realistic path for serious BVLOS |
+| [Open](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones) | **No** | VLOS only. Normally within 120 m of the closest point of the earth’s surface, subject to defined exceptions and local restrictions. |
+| [Specific](https://www.easa.europa.eu/en/domains/civil-drones-rpas/specific-category-civil-drones) | **Yes**, under the applicable operating conditions | Operational authorisation, an eligible standard-scenario declaration or applicable LUC privileges |
 | [Certified](https://www.easa.europa.eu/en/domains/civil-drones-rpas/certified-category-civil-drones) | **Yes** | Manned-aviation-like certification, for heavy/passenger |
 
 Key EASA docs:
 
 - [EASA Drone Regulations Hub](https://www.easa.europa.eu/en/domains/civil-drones-rpas)
-- [EASA Easy Access Rules (UAS Regulation EU)](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-unmanned-aircraft-systems-regulation-eu) — includes SORA, PDRA, STS guidance
-- Predefined Risk Assessments (PDRA) — pre-approved BVLOS scenarios — see Easy Access Rules above
-- Standard Scenarios (STS-01, STS-02) — STS-02 covers BVLOS in sparsely populated areas — see Easy Access Rules above
+- [EASA Easy Access Rules for UAS](https://www.easa.europa.eu/en/downloads/110913/en) — operating conditions and authorisation, declaration and LUC routes. For a full risk assessment, Denmark uses [SORA 2.5](https://www.droneregler.dk/erhvervsdroneflyvning/overblik-over-den-specifikke-kategori/sora-ansoegningsside) and stopped accepting new SORA 2.0 applications after 31 March 2026.
+- [Predefined Risk Assessment (PDRA)](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/specific-category-civil-drones/predefined-risk-assessment-pdra) — supports an authorisation application if the operation fits. [ED Decision 2026/010/R](https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026010r) revised G01, G02 and S01 from 21 November 2026. The listed legacy Article 11 means of compliance cease to apply from 1 January 2027. The revised annex omits PDRAs S02 and G03.
+- [Standard Scenarios (STS)](https://www.droneregler.dk/erhvervsdroneflyvning/overblik-over-den-specifikke-kategori/standardscenarier-sts-ansoegningsside) — STS-02 remains a declaration route for eligible BVLOS operations with a C6 aircraft, a controlled ground area and the scenario’s altitude and distance limits. The unclass-marked DIY relay described here does not qualify.
 
-**For Denmark specifically:** apply via [droneregler.dk](https://www.droneregler.dk/) and the [Trafikstyrelsen](https://www.trafikstyrelsen.dk/) for Specific category authorisations.
+**For Denmark specifically:** Apply via [droneregler.dk](https://www.droneregler.dk/). Until 31 December 2026, [BEK 1649](https://www.retsinformation.dk/eli/lta/2023/1649) applies. From 1 January 2027, [BEK 1025 of 20 November 2026](https://www.retsinformation.dk/eli/lta/2026/1025) applies. Section 4 requires active direct Remote ID nationwide for sensor-equipped drones with a take-off mass of at least 250 g. Exemptions cover model-aircraft flights at sites, meets or competitions within a geographically bounded area approved by Trafikstyrelsen, and tests or practice in areas it approved for that purpose. External modules must meet Part 6 of the Annex to Delegated Regulation (EU) 2019/945.
+
+Specific operations already require active, up-to-date direct Remote ID under [UAS.SPEC.050(1)(l)(ii)](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-unmanned-aircraft-systems?erules-id=ERULES-1963177438-15525). Danish liability insurance for this relay is mandatory, with at least 0.75 million SDR of cover (current order §4 and new order §6).
 
 ### USA / FAA
 
 - [FAA UAS hub](https://www.faa.gov/uas) — Part 107, waivers, Remote ID, BVLOS resources
-- [Remote ID rule](https://www.faa.gov/uas/getting_started/remote_id) — all drones over 250 g must broadcast ID
-- [FAA BVLOS ARC report (2022)](https://www.faa.gov/regulations_policies/rulemaking/committees/documents/index.cfm/document/information/documentID/5424) — the basis for future Part 108 rulemaking
+- [FAA Remote ID rule](https://www.faa.gov/uas/getting_started/remote_id) — applies to drones that are registered or required to be registered, including registered sub-250 g drones. A designated FAA-recognized identification area (FRIA) permits operation without broadcasting if its conditions are met.
+- [FAA BVLOS ARC report (2022)](https://www.faa.gov/regulations_policies/rulemaking/committees/documents/index.cfm/document/information/documentID/5424) — background for the [Part 108 proposed rule published in August 2025](https://www.govinfo.gov/content/pkg/FR-2025-08-07/html/2025-14992.htm).
 
 ### Frequency / spectrum
 
-| Region | ISM bands you can use license-free |
+| Region | Bands and conditions to check for licence-free use |
 |--------|-----------------------------------|
-| EU | 433 MHz (10 mW), 868 MHz (25 mW e.r.p. / 1 % duty cycle for the sub-bands ELRS EU868 uses; 500 mW exists only in 869.4–869.65 MHz), 2.4 GHz (100 mW e.i.r.p.), 5.8 GHz (**25 mW e.i.r.p., 5725–5875 MHz only** — ERC 70-03 Annex 1; the higher allowances in this band belong to other services, not FPV video) |
+| EU | 433 MHz and sub-GHz 868 MHz equipment are subject to sub-band, power and access requirements. EU868 spans sub-bands with different duty-cycle or access provisions. 2.4 GHz wideband data equipment is subject to a 100 mW e.i.r.p. limit and applicable equipment conditions. For 5.8 GHz video this guide uses **25 mW e.i.r.p. in 5725–5875 MHz** as its conservative EU ceiling. Check occupied emissions, antenna gain, feed losses and equipment conditions. A 25 mW conducted setting with 2 dBi net gain gives about 40 mW e.i.r.p. See [REGULATIONS.md](./REGULATIONS.md). |
 | US | 902–928 MHz (1 W), 2.4 GHz (1 W EIRP DSSS), 5.8 GHz (variable) |
 
-[ETSI EN 300 220](https://www.etsi.org/deliver/etsi_en/300200_300299/30022001/) governs EU 433/868 MHz. [ETSI EN 300 328](https://www.etsi.org/deliver/etsi_en/300300_300399/300328/) governs EU 2.4 GHz. Exceeding these makes the link illegal — and unless you've licensed amateur radio frequencies, you're stuck with ISM.
+Check the [Danish licence-exempt frequency order](https://www.retsinformation.dk/eli/lta/2025/1423/dan/pdf) and [CEPT SRD tables](https://docdb.cept.org/download/5013) for the actual sub-band and access method. [ETSI EN 300 220](https://www.etsi.org/deliver/etsi_en/300200_300299/30022001/) and [EN 300 328](https://www.etsi.org/deliver/etsi_en/300300_300399/300328/) are equipment standards. An amateur licence does not by itself permit airborne relay operation.
 
 ---
 
 ## Build Roadmap
 
-A pragmatic phased build that de-risks as you go:
+Before each outdoor phase, determine which category covers the actual test for both aircraft. Check local geo-zone limits and have the required flight and spectrum permissions, insurance and Remote ID in place. A test within Open may proceed under Open conditions. Get the applicable approval before any BVLOS or above-limit test.
 
 ### Phase 1 — Bench prototype (1–2 weekends)
 
-- Two Doodle Labs Helix radios (or pair of RFD900x) + Raspberry Pi CM4
-- Bench-test IP forwarding between two laptops via the radios
-- Measure throughput, latency, packet loss with `iperf3`
+- Use IP radios for IP tests or region-appropriate serial modems for telemetry tests.
+- Bench-test IP forwarding between laptops only with IP-capable radios. For RFD SiK modems, test serial telemetry instead.
+- Measure throughput, latency and packet loss. Use `iperf3` on IP links.
 - Verify MAVLink passes through with a SITL ([ArduPilot SITL](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html)) on one side, Mission Planner on the other
 
 ### Phase 2 — Static ground relay (1 weekend)
 
 - Put the relay payload on a 10 m mast
-- Fly your mission drone normally, route its link through the static relay
+- For the airborne portion, keep the mission drone within the operating envelope cleared for this phase.
 - Measure achievable range vs. direct
 - This proves the architecture without flying the relay
 
 ### Phase 3 — Multirotor relay flight (2–4 weekends)
 
 - Mount the payload on a heavy hex (Tarot 680 or similar)
-- Hover-test at 100 m AGL
+- Hover-test within the altitude, visibility and site limits applicable to this phase.
 - Validate antenna isolation in-flight
 - Measure achievable range at altitude
 
@@ -398,13 +399,13 @@ A pragmatic phased build that de-risks as you go:
 
 - Build/buy a Skywalker X8 or Believer
 - Add the relay payload + autopilot loiter mission
-- Test long-duration loiter (60+ min)
+- Test loiter endurance within the permitted operating envelope while preserving the measured battery reserve.
 - Validate failsafe behaviour
 
 ### Phase 5 — Operational deployment
 
-- Apply for Specific category authorisation (SORA)
-- Buy insurance ([Coverdrone](https://www.coverdrone.com/), [Skywatch.AI](https://skywatch.ai/), national equivalents)
+- Confirm the applicable Specific-category route covers the deployment before flight. Use a matching PDRA or SORA 2.5 for an authorisation application as applicable.
+- Confirm that liability insurance covers the deployment ([Coverdrone](https://www.coverdrone.com/), [Skywatch.AI](https://skywatch.ai/), national equivalents).
 - Train two operators (one flying mission, one minding relay)
 - Build go/no-go checklists
 
@@ -505,7 +506,7 @@ A pragmatic phased build that de-risks as you go:
 
 - [EASA Civil Drones Hub](https://www.easa.europa.eu/en/domains/civil-drones-rpas)
 - [EASA Easy Access Rules (UAS Regulation)](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-unmanned-aircraft-systems-regulation-eu) — full SORA / PDRA / STS guidance
-- [EU Drone Regulation 2019/947 (consolidated)](https://eur-lex.europa.eu/eli/reg_impl/2019/947/oj/eng)
+- [Regulation (EU) 2019/947 in EASA’s June 2026 consolidated UAS rulebook](https://www.easa.europa.eu/en/downloads/110913/en). See the November ED Decision above for later AMC changes.
 - [Danish droneregler.dk](https://www.droneregler.dk/)
 - [Trafikstyrelsen (Danish CAA)](https://www.trafikstyrelsen.dk/)
 - [German LBA](https://www.lba.de/) — search "UAS" for current drone rules
@@ -535,7 +536,7 @@ A pragmatic phased build that de-risks as you go:
 - [r/diydrones](https://www.reddit.com/r/diydrones/)
 - [r/Multicopter](https://www.reddit.com/r/Multicopter/)
 - [r/UAVmapping](https://www.reddit.com/r/UAVmapping/)
-- [r/AmateurRadio](https://www.reddit.com/r/amateurradio/) — for licensed-band relay builds
+- [r/AmateurRadio](https://www.reddit.com/r/amateurradio/) — amateur radio community
 
 ### Insurance and operations
 
@@ -553,6 +554,6 @@ A pragmatic phased build that de-risks as you go:
 
 ---
 
-*Last updated: 2026-06-08. This is a design reference, not legal advice. BVLOS without authorisation is illegal in most jurisdictions — see [Regulatory](#regulatory) before building.*
+*Original design reference dated 2026-06-08. See [Regulatory](#regulatory) before planning outdoor tests.*
 
 *Link policy: vendor homepages and project sites are preferred over specific SKU/product pages, which rot quickly in the hobby drone space. Where a product page is critical (e.g. EU regulatory documents), it's linked directly. When a vendor goes dark, search RCGroups, AliExpress, or the [Wayback Machine](https://web.archive.org/) for current stock and clones.*

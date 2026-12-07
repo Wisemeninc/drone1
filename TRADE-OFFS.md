@@ -18,7 +18,7 @@ The fundamental physics of quadcopter design means you cannot maximize distance,
 ```
 
 - **Optimize for speed** → high KV, small battery, light frame → kills range and time
-- **Optimize for range** → low KV, big battery, 900MHz link, high-power VTX → kills speed and agility
+- **Optimize for range** → an efficient cruise setup, enough usable energy for the return, and reliable links within local limits
 - **Optimize for flight time** → low KV, medium battery, light frame → moderate speed, moderate range
 - **You cannot max all three.** Every component choice is a trade-off.
 
@@ -30,18 +30,18 @@ The fundamental physics of quadcopter design means you cannot maximize distance,
 
 | KV Rating | Speed | Efficiency | Flight Time | Range |
 |-----------|-------|-----------|-------------|-------|
-| 1700-1800 (6S) | Moderate | **Best** | **Longest** | **Best** (efficient cruise) |
-| 1900-2100 (6S) | Good | Good | Good | Good |
-| 2400-2550 (4S) | Good | Moderate | Moderate | Moderate |
-| 2700+ (4S) | **Maximum** | Poor | **Shortest** | **Worst** (power hungry) |
+| 1700-1800 (6S) | Cruise-oriented | Depends on the prop and load | Measure on the build | Measure battery and links separately |
+| 1900-2100 (6S) | Freestyle-oriented | Depends on the prop and load | Measure on the build | Measure battery and links separately |
+| 2400-2550 (4S) | Freestyle-oriented | Depends on the prop and load | Measure on the build | Measure battery and links separately |
+| 2700+ (4S) | Race-oriented | Depends on the prop and load | Measure on the build | Measure battery and links separately |
 
-**The physics:** Lower KV = slower RPM = less air resistance on props = less wasted energy. A 1700KV motor at cruise draws 3-5A per motor. A 2700KV motor at cruise draws 6-10A per motor.
+**The physics:** KV is approximately no-load RPM per volt. Actual RPM, current and cruise efficiency depend on voltage, the motor, prop load, airframe and flight conditions.
 
-**Quantified:** Dropping from 2500KV to 1900KV on the same 5" frame = ~30% more flight time at cruise speed.
+**Quantified:** At equal voltage, going from 2700 KV to 1900 KV reduces nominal no-load RPM by 29.6%. At nominal pack voltage, 1900 KV on 6S gives 5.6% more no-load RPM than 2700 KV on 4S. Measure speed and endurance separately.
 
 ### Battery Size (Capacity)
 
-| Battery (6S) | Weight | Flight Time | Agility | Range |
+| Battery (6S) | Example Weight | Illustrative Flight Time | Agility | Battery-Limited Range |
 |--------------|--------|-------------|---------|-------|
 | 1050mAh | 165g | 3-4 min | Best | Short |
 | 1300mAh | 195g | 4-5 min | Great | Medium |
@@ -63,7 +63,7 @@ Flight time
     |/__________________ Battery capacity (mAh)
 ```
 
-**Formula:** Every 100g added to AUW (all-up weight) requires ~10-15% more hover power. At some point, extra battery weight costs more energy to carry than it provides.
+**Hover power:** At fixed rotor disk area, ideal induced power scales with weight to the 3/2 power. Going from 650 g to 750 g increases that part of hover power by about **24%**. Measure total power on the actual build.
 
 **Sweet spots:**
 - 5" freestyle: 1300-1500mAh (4S or 6S)
@@ -86,47 +86,47 @@ Flight time
 
 ### Frame Weight
 
-| Frame Weight Change | Speed Impact | Flight Time Impact | Range Impact |
+| Frame Weight Change | Speed Impact | Flight Time Impact | Battery-Limited Range Impact |
 |--------------------|--------------|--------------------|--------------|
-| Save 30g | +2-3% top speed | +3-5% flight time | +3-5% range |
-| Save 50g | +4-5% top speed | +5-8% flight time | +5-8% range |
+| Save 30g | Depends on the build | May improve | May improve |
+| Save 50g | Depends on the build | May improve | May improve |
 
-**Reality check:** Frame weight matters LEAST compared to battery and motor choices.
-- Budget frame (Source One): ~110g → AUW 650g
-- Premium frame (Five33): ~75g → AUW 615g
-- Difference: 35g saves ~5% battery = ~15-20 seconds extra flight time
+**Reality check:** Compare frame weight with the rest of the ready-to-fly build.
+- Example budget frame: ~110g → AUW 650g
+- Example lighter frame: ~75g → AUW 615g
+- Difference: 35 g. Measure current and flight time on the same pack and prop setup.
 
-Spending $70 more on a frame for 15 seconds is rarely worth it for beginners. Put that money into better batteries instead.
+Compare replacement-arm cost and durability as well as mass.
 
 ### Radio System (Maximum Control Range)
 
-| System | Real-World Max Range | Latency | Cost |
+| System | Link Reach / Danish Equipment Conditions | Latency | Cost |
 |--------|---------------------|---------|------|
-| FrSky ACCESS (2.4GHz) | 1-2 km | 9-18ms | Built into radio |
-| ELRS 2.4GHz (250mW) | 10-15 km | 2-5ms | $12 RX |
-| ELRS 2.4GHz (1W) | 20-30 km | 2-5ms | $30-50 TX module |
-| **ELRS 900MHz (1W)** | **30-50+ km** | 5-8ms | $20-30 RX |
-| TBS Crossfire (900MHz) | 30-40+ km | 5-7ms | $180 TX + $30 RX |
+| FrSky ACCESS (2.4GHz) | Configuration- and site-dependent | 9-18ms | Built into radio |
+| ELRS 2.4 GHz (250 mW) | Rated setting exceeds the EU 100 mW e.i.r.p. limit with unity antenna gain | Mode-dependent | $12 RX |
+| ELRS 2.4 GHz (1 W) | Rated setting exceeds the EU 100 mW e.i.r.p. limit with unity antenna gain | Mode-dependent | $30-50 TX module |
+| **ELRS FCC915 (1 W)** | Outside Danish licence-free FPV conditions | Mode-dependent | $20-30 RX |
+| TBS Crossfire (868/915 MHz) | Use the applicable EU variant and verify the sub-band and access conditions | Mode-dependent | $180 TX + $30 RX |
 
-**Critical insight:** For 99% of pilots, the **video link fails before the control link.** Your usable range is limited by what you can SEE, not what you can control.
+**Check both links.** [ExpressLRS distance records](https://www.expresslrs.org/info/long-range/) are packet-rate-specific and give no Danish/EU range guarantee. Match the transmitter and receiver domains and verify the exact equipment’s Danish power and channel-access conditions.
 
 ### Video System (Maximum Video Range)
 
-| System | Usable Video Range | EU-legal **equipment**? | Notes |
+| System | Video Link Reach | Danish/EU Equipment Conditions | Notes |
 |--------|-------------------|-----------|-------|
-| **Analog 25mW** | **200-500m** | ✅ **Yes** | The only licence-free analog setting in the EU — **and only on channels inside 5725–5875 MHz** (R4–R6, A2–A7, B2–B7, F1–F6) |
-| Analog 200mW | 500m-1.5km | ❌ No | Over the 25mW cap; an amateur licence is not a reliable workaround (see REGULATIONS.md) |
-| Analog 800mW | 1-3 km | ❌ No | Over the 25mW cap; an amateur licence is not a reliable workaround (see REGULATIONS.md) |
-| **Analog 1.6W** | **2-5 km** | ❌ **No — 64× the limit** (conducted; ~100× as e.i.r.p.) | Maximum analog, illegal to transmit here |
-| DJI O4 (standard) | 10-13 km (FCC) | ✅ CE mode — **~6 km equipment reach, not a distance you may fly** | Same 25mW on 5.8GHz as everyone; range from link budget + 5.1GHz band |
-| HDZero | 3-5 km | ⚠️ CE-limited — no published CE figure | Lower power digital |
-| Walksnail | 5-8 km | ⚠️ CE-limited — no published CE figure | Mid-range digital |
+| **Analog 5.8 GHz at compliant power** | Setup-dependent | Use **25 mW e.i.r.p.** as the conservative EU ceiling in **5725–5875 MHz** | Check occupied emissions, antenna gain, feed losses and equipment conditions. See the conservative channel shortlist in [REGULATIONS.md](./REGULATIONS.md). |
+| Analog 200mW | 500 m–1.5 km illustrative at rated output | Rated output exceeds the guide’s licence-free ceiling with unity antenna gain | Check the compliant configuration before use |
+| Analog 800mW | 1–3 km illustrative at rated output | Rated output exceeds the guide’s licence-free ceiling with unity antenna gain | Check the compliant configuration before use |
+| **Analog 1.6W** | **2–5 km illustrative at rated output** | Rated output is outside Danish licence-free FPV conditions | Nominal conducted power is 64× 25 mW, before antenna gain and losses |
+| [DJI O4 / O4 Wide / O4 Pro](https://www.dji.com/o4-air-unit/specs) | O4 and Wide 10 km FCC / 6 km CE. Pro 15 km FCC / 8 km CE. | Use the CE configuration | DJI range tests used Goggles 3/N3 in unobstructed, interference-free conditions. |
+| HDZero | 3–5 km illustrative link estimate | CE configuration. No verified CE reach. | Lower power digital |
+| Walksnail | 5–8 km illustrative link estimate | CE configuration. No verified CE reach. | Mid-range digital |
 
-**If you want legal range in Denmark, it comes from a digital system's link budget, not from VTX power.** Every system — analog or digital, DJI included — is held to 25mW e.i.r.p. on 5.8GHz. The DJI O4 does ~6 km at that cap because of OFDM, error correction, receive sensitivity, and access to the 5.1GHz band at up to 23 dBm (CE) that a bare analog VTX cannot legally use. Certification lets a system be sold to use those bands and modes; it does not raise anyone's power cap. That is the real argument for digital in the EU, and it is stronger than image quality.
+**Check radiated power.** A menu setting of 25 mW conducted plus 2 dBi net antenna gain gives about 40 mW e.i.r.p. DJI lists 5.1 and 5.8 GHz separately and does not identify a band for its CE range result.
 
-**The real range limiter in most builds is the video system, not the radio.** In the EU it is the video system's *legal power cap*, which binds far tighter than the hardware.
+**Check link reach and endurance separately.** Video reception, RC reliability and the energy needed to return all constrain usable distance.
 
-**And VLOS binds tighter than either.** The column above is about whether the *equipment* may legally transmit — not how far you may fly. Denmark's Open category requires unaided visual line of sight at all times, which for a 5" quad is about **134 m** by Trafikstyrelsen's published formula, regardless of what the video link can do. A 6 km DJI link is legal equipment used illegally unless you hold a Specific-category authorisation. See [REGULATIONS.md](./REGULATIONS.md) and [DISTANCE-RANGE.md](./DISTANCE-RANGE.md).
+**Stay within actual unaided VLOS in Open.** Danish guidance uses the smaller of the size and visibility estimates. A measured 0.35 m diagonal prop-tip span gives 134.45 m before visibility can reduce it. Open-category goggle FPV requires an observer alongside the pilot. See [DISTANCE-RANGE.md](./DISTANCE-RANGE.md) for calculation and Danish operating rules.
 
 ---
 
@@ -152,7 +152,7 @@ Spending $70 more on a frame for 15 seconds is rarely worth it for beginners. Pu
 | Battery | 1300-1500mAh | Good flight time without sluggishness |
 | Props | Tri-blade 5040-5046 | Good grip, responsive |
 | Frame | 100-120g, 5mm arms | Durable enough for crashes |
-| VTX | Digital or high-power analog | Good range for spots |
+| VTX | Digital in CE mode or analog in a compliant configuration | Match link and latency to the site |
 
 **Result:** 120-140 km/h capable, 4-6 min flights, responsive and durable
 
@@ -164,11 +164,11 @@ Spending $70 more on a frame for 15 seconds is rarely worth it for beginners. Pu
 | Battery | 1500-2000mAh 6S | Extended flight time |
 | Props | Bi-blade 5030-5035 | Most efficient |
 | Frame | Lightweight, GPS mount | Every gram counts |
-| Radio | ELRS 900MHz | Maximum control range |
-| VTX | DJI O4 (10km+) or analog 1.6W | Video is the range limit |
-| Firmware | iNav | GPS return-to-home safety |
+| Radio | EU-compliant ELRS 2.4 GHz or verified EU868 equipment | Match transmitter and receiver domains |
+| VTX | DJI O4 in CE mode (6 km test reach) or analog in a compliant configuration | Check the video link independently of battery endurance |
+| Firmware | INAV | Configurable GPS return-to-home with valid home and navigation |
 
-**Result:** 80-100 km/h cruise, 8-15 min flights, 5-15 km usable range
+**Result:** Using 80–100 km/h and 8–15 min as example inputs, the still-air battery radius is **4.3–10.0 km one way** ((8 ÷ 60 × 80) ÷ 2.5 to (15 ÷ 60 × 100) ÷ 2.5). Link reach and Open-category VLOS impose separate limits.
 
 ### Profile 4: Cinematic / Camera Drone
 
@@ -178,10 +178,10 @@ Spending $70 more on a frame for 15 seconds is rarely worth it for beginners. Pu
 | Battery | 1500-1800mAh 6S | Compensate for extra weight |
 | Props | Tri or quad-blade, low pitch | Smooth, stable |
 | Frame | Deadcat (props out of camera view) | Clean footage |
-| VTX | DJI O4 (4K recording) | Onboard 4K footage |
+| VTX | DJI O4 (4K recording) | Onboard 4K. Base O4 and Wide need a regulated 3.7–13.2 V supply. Fully charged 4S and 6S exceed that range. |
 | Camera | GoPro or naked GoPro (additional) | Better footage than DJI O4 camera |
 
-**Result:** Smooth, stable, 4-6 min with good footage, 5-10 km range
+**Result:** Smooth, stable filming with an illustrative 4–6 min of flight time. Check battery endurance and usable video reach with the actual payload.
 
 ---
 
@@ -197,7 +197,7 @@ What do you primarily want to do?
 │   └── 4S/6S, 2400/1900KV, 1300mAh, tri-blade 5043, digital or analog
 │
 ├── Long range exploration
-│   └── 6S, 1700KV, 1500-2000mAh, bi-blade, ELRS 900MHz, GPS + iNav
+│   └── 6S, 1700KV, 1500-2000mAh, bi-blade, region-compliant ELRS, GPS + INAV
 │
 ├── Cinematic filming
 │   └── 6S, 1900KV, 1500mAh, tri/quad-blade low pitch, DJI O3, GoPro
@@ -212,36 +212,36 @@ What do you primarily want to do?
 
 | Change | Speed Impact | Flight Time Impact | Range Impact | Cost Impact |
 |--------|-------------|-------------------|--------------|-------------|
-| 4S → 6S | Same (match KV to voltage) | +15-25% | +15-25% | +$10-15/pack |
-| 2700KV → 1900KV | -30% top speed | +30% | +30% | Same |
+| 4S → 6S | Depends on the motor and prop | Depends on usable Wh and power draw | Depends on endurance and links | +$10-15/pack |
+| 2700KV → 1900KV | 29.6% lower no-load RPM at equal voltage | Measure on the build | Measure on the build | Same |
 | 1300mAh → 1800mAh | -5% (weight) | +20-30% | +20-30% | +$8-12/pack |
 | Tri-blade → Bi-blade | -10% acceleration | +15-20% | +15-20% | Same |
-| Analog → DJI O4 | No change | -5% (weight) | +200-400% video range | +$350-450 |
+| Analog → DJI O4 | Depends on installed mass | Depends on mass and power draw | Video reach depends on both setups and conditions | +$350-450 |
 | High-pitch → Low-pitch | -15% top speed | +10-15% | +10-15% | Same |
-| Add GPS + iNav | No change | -2% (weight) | Infinite (RTH) | +$12-20 |
-| ELRS 2.4 → 900MHz | No change | No change | +100-200% control | +$15-25 |
+| Add GPS + INAV | Depends on installed mass | Depends on mass and power draw | Configured RTH adds zero battery, link or legal range | +$12-20 |
+| ELRS 2.4 GHz → EU868 | Little direct effect | Depends on hardware | Control-link reach depends on rate, antennas and local RF conditions | +$15-25 |
 
 ---
 
 ## Summary: What Matters Most
 
-**Ranked by impact on flight time (most to least):**
-1. Motor KV selection (30% difference)
-2. Battery capacity (20-30% difference)
-3. Prop pitch and blade count (15-20%)
-4. Battery chemistry (4S vs 6S efficiency: 15-25%)
-5. Frame weight (3-8%)
-6. VTX system weight (2-5%)
+**Factors affecting flight time:**
+1. Motor and prop efficiency at cruise
+2. Usable battery energy and added pack mass
+3. Prop pitch and blade count
+4. Series cell count, motor pairing and current draw. At equal input power and nominal per-cell voltage, 6S draws two-thirds the current of 4S. The cell count does not specify battery chemistry.
+5. Frame and payload weight
+6. VTX system weight and power draw
 
-**Ranked by impact on usable range:**
-1. Video system (analog 1km vs DJI O4 10km — 10x difference)
-2. Radio protocol (FrSky 2km vs ELRS 900MHz 50km)
-3. Battery capacity (more flight time = more distance possible)
-4. Motor efficiency (extends cruise distance)
-5. Prop efficiency (bi-blade for range)
+**Factors affecting usable range:**
+1. Actual VLOS and the applicable operating conditions
+2. Video and RC link reach in compliant settings
+3. Usable battery energy for the route and reserve
+4. Motor efficiency at cruise
+5. Prop efficiency at the intended speed
 
 **Ranked by impact on speed:**
-1. Motor KV (direct RPM relationship)
+1. Motor KV and pack voltage (no-load RPM), plus motor response under load
 2. Prop pitch (direct thrust angle)
 3. AUW / power-to-weight ratio
 4. Frame aerodynamics (minimal at hobby speeds)

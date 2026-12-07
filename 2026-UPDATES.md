@@ -2,7 +2,7 @@
 
 > **Note (May 2026):** All corrections below have been inlined into the base documentation files (COMPONENTS.md, BUILD-GUIDE.md, BUDGET-TIERS.md, SHOPPING-LIST.md, TRADE-OFFS.md, REGULATIONS.md). This file now serves as a changelog explaining *why* things changed. Each base doc is accurate standalone — you don't need to cross-reference this file.
 
-Last updated: **September 14, 2026.**
+Last updated: **December 7, 2026** (corrections only). For what changed after September, see [2026-12-UPDATE.md](./2026-12-UPDATE.md).
 
 ---
 
@@ -10,23 +10,25 @@ Last updated: **September 14, 2026.**
 
 Four months of drift, checked on 2026-09-05 against vendor release notes and authority pages where they exist; sourcing is noted per item, and items that rest on shop listings or buyer-guide roundups say so. The regulatory item is the one that should change what you buy.
 
-### A. Denmark: Remote-ID proposed for all drones of 250 g or more — from 1 Jan 2027
+### A. Denmark adopts direct Remote ID for sensor-equipped drones of at least 250 g
 
 **This supersedes the "no major 2026 changes" line this file used to carry.**
 
-In June 2026 Trafikstyrelsen put an amended drone declaration out to consultation (deadline 21 August 2026, now closed) requiring **Remote-ID or equivalent remote identification on every drone of 250 g or more** (*mindst 250 g*), expected in force **1 January 2027**. Drones under 250 g are caught only when flying in security-critical zones with sensors such as a camera.
+[BEK 1025 of 20 November 2026](https://www.retsinformation.dk/eli/lta/2026/1025) was published on 23 November 2026. BEK 1649 applies through 31 December 2026. BEK 1025 applies from 1 January 2027 and repeals BEK 1649. From then, drones with one or more sensors, including FPV cameras, and a take-off mass of at least 250 g must fly with active direct Remote ID throughout Denmark (§4). That includes this 500–700 g DIY quad in Open A3, with no transition period for private pilots.
 
-A 500–700 g DIY quad is squarely in scope, and the A3 exemption that covers non-C-marked builds today is exactly what the proposal removes. The same draft widens mandatory distances around commercial ports, airports, prisons and certain government facilities, and requires logbooks to be produced **to the police** on demand.
+Model aircraft flown at model-flying sites, meets or competitions are exempt within geographically bounded areas approved by Trafikstyrelsen, as are test and practice flights in areas approved for that purpose (§4 stk. 2–3). Under §5, a sensor-equipped drone under 250 g otherwise exempt from Remote ID may fly in a flight-safety-critical or security-critical drone zone with active compliant direct Remote ID and a zone permit, or at an approved model-flying site.
 
-Separately, **the DK-STS-03 droneerklæring expired 1 January 2026** — a *Specific-category* standard scenario used by commercial operators. It never applied to Open-category hobby flying, so it changes nothing for this guide's reader; it is noted because older Danish guidance written for it still circulates. The draft Remote-ID rules also carry an **exemption for model-flying fields, meets and competitions** (§4 stk. 2).
+This 5-inch build already requires a logbook outside the model-club exemption under [BEK 1649 §5](https://www.retsinformation.dk/eli/lta/2023/1649). Keep it for five years and show it to Trafikstyrelsen on request. From 1 January 2027, show it to police on request too (BEK 1025 §7). For manual logs, record date, start/end time, aircraft, area or route, maximum height above terrain, and pilot name and certificate.
+
+Separately, **the DK-STS-03 droneerklæring expired 1 January 2026**. It was a Specific-category standard scenario. Open A3 hobby flights follow their own rules.
 
 An earlier version of this section also claimed an **EASA "privately built drones framework"** was due in Q3 2026. No such EASA rulemaking could be found; the claim traced to a blog. The governing rule — `UAS.OPEN.040(4)(a)`, privately built under 25 kg in A3 — is permanent, and the Article 22 transition that did expire (31 Dec 2023) applied to commercial legacy drones, not home builds. Removed.
 
-**Impact on builds:** budget €30–50 for an external Remote ID module (DroneTag Mini, Aerobits) and account for its weight now. See [REGULATIONS.md](./REGULATIONS.md) for the full picture. Still a proposal, not final law — verify at [droneregler.dk](https://www.droneregler.dk).
+**Impact on builds:** Budget **€89** for the [Dronetag BS](https://www.dronetag.com/products/bs) (manufacturer list price, December 2026) and allow for its installed weight. External equipment must meet Part 6 of the Annex to Delegated Regulation (EU) 2019/945. Check any alternative's declaration of conformity and installation requirements. A bare ESP32 or flight-controller firmware broadcast is not an established compliance route. See [REGULATIONS.md](./REGULATIONS.md) and [droneregler.dk](https://www.droneregler.dk).
 
-### B. Betaflight 2026.6 / 2026.6.1 (June 2026)
+### B. Betaflight 2026.6 / 2026.6.1 (August 2026)
 
-Supersedes 2025.12 throughout this guide.
+The June builds were release candidates. 2026.6.1 shipped on 2 August and 2026.6.2 followed on 16 September. The changes below are from the 2026.6 series.
 
 - **GPS Rescue rebuilt** on a new 3D position estimator — noticeably more precise
 - **Optical flow position hold** — holds position without GPS lock (needs a supported flow sensor)
@@ -37,20 +39,24 @@ Supersedes 2025.12 throughout this guide.
 - **Expanded MAVLink** telemetry for QGroundControl
 - **Autopilot and waypoint missions — simulation only, not flight-ready.** Do not plan a build around them.
 
-**Impact on builds:** GPS modules are more worth having than ever. The old "4kHz cap in BF 2025.12" framing in this guide asserted a firmware cap; the 2026.6 release notes contain no such cap, so the claim has been reworded to what the evidence supports — no documented cap, with 4kHz as the practical ceiling F4 CPU headroom allows. Absence from the release notes is not positive evidence of full support, and the guide no longer says "Full".
+**Impact on builds:** GPS is useful for Rescue when the feature is configured and tested. On F4, start at 4 kHz and check the target, gyro rate, motor protocol and scheduler load before changing it. Betaflight applies loop restrictions conditionally. [Betaflight configuration source](https://raw.githubusercontent.com/betaflight/betaflight/2025.12.1/src/main/config/config.c)
+
+[Betaflight 2026.12.1](https://github.com/betaflight/betaflight/releases/tag/2026.12.1), released 2 December 2026, is the current stable release after 2026.6.2. The [Betaflight App](https://github.com/betaflight/betaflight-app) now assigns UARTs per feature, with Ports serving as an overview. Waypoint missions remain experimental despite early field tests. [2026.12 release notes](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes)
+
+**This guide's advice for beginners:** Use 2026.12.1 or stay on 2026.6.2 for a few weeks while the new release settles. Back up your configuration either way and treat a cross-release upgrade as a fresh setup.
 
 ### C. ExpressLRS 4.1.0 (July 2026)
 
-The current stable release, and **compatible with all hardware already on any 4.x version** — no repeat of the 3.x → 4.x break.
+[4.1.0](https://github.com/ExpressLRS/ExpressLRS/releases/tag/4.1.0), released 17 July 2026, is the current stable release. Check the exact hardware target and keep your transmitter and receiver on the same compatible major version and RF mode.
 
 - Smarter dynamic power (power-down threshold lowered from +1.5 SD to +0.5 SD, so it drops power more readily on a good link)
 - Substantially fewer false "telemetry lost" callouts, via a linearly-scaled grace period
 - **Bind phrases settable from the handset Lua script** — no WiFi needed
-- **GPS time sync to the flight controller** over a new CRSF sensor type — pairs with Betaflight 2026.6
+- **GPS time sync to the handset** from the flight controller or a serial GPS via a new CRSF message
 - WebUI VBAT calibration, millivolt-precision voltage telemetry
-- Groundwork for Semtech's **LR2021** 4th-gen LoRa chip — the first to do LoRa, FLRC and FSK on both 2.4GHz and 900MHz
+- Groundwork for Semtech's **LR2021**. Upstream support landed after 4.1.0 and is outside the current stable release. [Upstream change](https://github.com/ExpressLRS/ExpressLRS/pull/3697)
 
-**Impact on builds:** none to your shopping list. Flash to 4.1 and keep TX and RX on the same major version.
+**Impact on builds:** A matched 3.x setup can stay on 3.x. See the 4.0 upgrade checks below before moving either end of the link to 4.x.
 
 ### D. RadioMaster TX16S MK3 (January 2026)
 
@@ -58,21 +64,21 @@ The premium radio pick in this guide was the previous generation.
 
 | Radio | Notes |
 |-------|-------|
-| **TX16S MK3** | **Current flagship** — STM32 H7 processor, larger 5" screen, dual-band Gemini ELRS, same form factor and same price as the MKII |
-| TX16S MKII | Previous gen, still excellent, may be discounted |
+| **TX16S MK3** | **Current flagship** — STM32 H7, 5-inch screen, dual-band Gemini ELRS, [ELRS version $199.99](https://radiomasterrc.com/products/tx16s-mk3-radio-controller) |
+| TX16S MKII | Previous generation, [manufacturer list price $219.99](https://radiomasterrc.com/products/tx16s-mark-ii-radio-controller) |
 
-Gemini Xrossband transmits on 2.4GHz and 900MHz simultaneously — but only with a Gemini-capable receiver on the aircraft.
+Prices are RadioMaster's December 2026 USD listings before Danish landed costs. Simultaneous 2.4 GHz and 900 MHz operation requires a [Gemini Xrossband (GemX) receiver](https://www.expresslrs.org/software/gemini/).
 
 ### E. Digital video: the field widened
 
 The old "no major confirmed 2026 products" line for HDZero/Walksnail no longer holds.
 
-- **Walksnail Avatar HD Pro** — 1080p/100fps feed, onboard 4K/60 recording, 22-28ms depending on mode. Walksnail also has the widest VTX range of any system now (7g 1S Lite kits up to 35g dual-antenna Pro kits), and spent 2025-26 fixing its firmware-stability reputation.
+- **Walksnail Avatar HD Pro** — 1080p/60 video, 1080p or 720p onboard recording and a manufacturer-quoted 22 ms average delay at high frame rate. Caddx lists 1080p/120 camera compatibility separately. The **Moonlight Kit** records 4K/60 onboard. [Avatar HD Pro](https://www.caddxfpv.com/products/walksnail-avatar-hd-pro-kit) · [Moonlight Kit](https://www.caddxfpv.com/products/walksnail-moonlight-kit)
 - **OpenIPC and Ascent** now appear routinely in 2026 system comparisons alongside DJI, HDZero and Walksnail. OpenIPC is the open-source, no-lock-in option.
 
 **Sourcing caveat:** the OpenIPC/Ascent entries come from 2026 buyer-guide roundups rather than hands-on testing — research before buying.
 
-**No change:** DJI O4 is still current-generation. **There is no O5.** DJI's own O4 Air Unit release notes were still being updated in March 2026.
+**DJI O4 remains the current generation.** The range includes O4, O4 Wide and O4 Pro. DJI's Danish download page lists release notes dated 2 July 2026. [DJI O4 release notes and downloads](https://www.dji.com/dk/downloads/products/o4-air-unit)
 
 ---
 
@@ -84,22 +90,23 @@ The DJI O3 Air Unit is now previous-generation. **DJI O4** is the current system
 
 | System | Status | Notes |
 |--------|--------|-------|
-| DJI O3 | Previous gen | Still works, still sold, still good. Cheaper now. |
-| **DJI O4** | **Current gen** | Latest air unit, improved link |
-| **DJI O4 Pro** | **Current gen** | Higher-end variant |
-| **DJI Remote Controller 3 (RC3)** | **New** | Compact radio that talks directly to O4 air units — no separate receiver needed |
+| DJI O3 | Previous gen | 7.4–26.4 V input |
+| **DJI O4** | **Current gen** | 3.7–13.2 V input |
+| **DJI O4 Wide** | **Current gen** | Wide variant, 3.7–13.2 V input |
+| **DJI O4 Pro** | **Current gen** | Higher-end variant, 7.4–26.4 V input |
+| **DJI FPV Remote Controller 3 (RC3)** | Introduced 11 April 2024 | DJI control with Goggles 3 or N3. Configure the FC for SBUS. |
 
 **Impact on builds:**
-- Premium tier: Consider DJI O4 Air Unit instead of O3
-- DJI RC3 is an alternative to RadioMaster + ELRS if you commit fully to DJI ecosystem
-- O3 is now a mid-range option (likely discounted)
+- Consider DJI O4 for a premium build. On 4S or 6S, feed O4 or O4 Wide from a regulated rail within spec with sufficient current capacity. A full 4S pack is 16.8 V and a full 6S is 25.2 V, so keep either model off the raw battery feed, including when replacing an O3. [DJI O4 specs](https://www.dji.com/o4-air-unit/specs) · [DJI O3 manual](https://dl.djicdn.com/downloads/DJI_O3_Air_Unit/20230329/DJI_O3_Air_Unit_User_Manual_v1.0_EN.pdf)
+- Goggles are required for video. For DJI control, pair Goggles 2 or Integra with DJI FPV Remote Controller 2, or Goggles 3 or N3 with DJI FPV Remote Controller 3. Use an FC with SBUS support and configure it for SBUS. [DJI compatibility](https://www.dji.com/o4-air-unit/faq) · [RC3 announcement](https://www.dji.com/dk/newsroom/news/dji-launch-avata-2-en)
+- O3 is a previous-generation mid-range option. Compare current prices.
 
-### 2. ExpressLRS 4.0 (Major Release — Feb 2025)
+### 2. ExpressLRS 4.0.0 (Major Release — 6 February 2026)
 
 **ELRS 4.0 is a breaking change. Not backward-compatible with ELRS 3.x/2.x/1.x.**
 
 Key new features:
-- **1000Hz FSK mode (K1000)** on 2.4GHz — even lower latency
+- **1000 Hz FSK mode (K1000)** on 2.4 GHz for LR1121 hardware, with module baud rate of at least 921k
 - **Automatic Antenna Diversity** — switches between True Diversity and Gemini modes automatically
 - **Statistical Adaptive Dynamic Power** — smarter power management replaces fixed thresholds
 - **Double telemetry bandwidth** in Gemini mode
@@ -109,12 +116,11 @@ Key new features:
 **Breaking changes:**
 - **STM32-based hardware dropped** — R9M, ExpressLRS PP, Ghost hardware no longer supported
 - **Flash filesystem changed** from SPIFFS to LittleFS — settings lost on upgrade
-- All transmitters and receivers must be on ELRS 4.x to communicate
+- TX and RX need the same compatible major version and RF mode. The arming channel changes in certain full-resolution modes.
 
 **Impact on builds:**
-- Only buy ESP-based ELRS hardware (all current RadioMaster/HappyModel/BetaFPV stuff is ESP-based — you're fine)
-- Make sure TX and RX are both running ELRS 4.x after flashing
-- The K1000 mode at 1000Hz is the new performance target
+- Verify support for the exact target before flashing. Betaflight SPI receiver support is built into the FC firmware and defaults to ELRS v3 unless built with `USE_ELRSV4`. [SPI receivers](https://www.expresslrs.org/hardware/spi-receivers/) · [Betaflight SPI source](https://raw.githubusercontent.com/betaflight/betaflight/2026.12.1/src/main/rx/expresslrs_common.h)
+- Before moving from 3.x to 4.x, back up your settings. After flashing, verify binding, channel mappings, arming and failsafe with props off. [ExpressLRS 4.0.0 release notes](https://github.com/ExpressLRS/ExpressLRS/releases/tag/4.0.0)
 
 ### 3. Betaflight 2025.12 (New Versioning + Major Features)
 
@@ -122,7 +128,7 @@ Betaflight switched to **calendar-based versioning** (YYYY.M.PATCH) with release
 
 **New autonomous flight features:**
 - **Altitude Hold** — maintains altitude via barometer/GPS
-- **Position Hold** — holds GPS position (needs GPS + magnetometer)
+- **Position Hold** — GPS-based hold needs a usable heading from a calibrated compass or GPS-derived heading acquired in flight. A compass is recommended. [Betaflight 2026.6 release notes](https://betaflight.com/docs/wiki/release/Betaflight-2026-6-Release-Notes)
 - **Collision Detection** — experimental
 - **Auto-disarm on landing impact** — safety feature
 
@@ -130,7 +136,7 @@ Betaflight switched to **calendar-based versioning** (YYYY.M.PATCH) with release
 - H725 CPU (next-gen FC processor)
 - Raspberry Pi RP2350 MCU
 - APM32F40X series (Chinese STM32 alternative)
-- New gyros: IIM42653, ICM456xx, ICM-42688-P, LSM6DSV16X
+- New gyro support includes IIM42653, ICM456xx and LSM6DSV16X. The ICM-42688-P driver was already present in [Betaflight 4.5.0](https://raw.githubusercontent.com/betaflight/betaflight/4.5.0/src/main/drivers/accgyro/accgyro_spi_icm426xx.c).
 
 **Other additions:**
 - ELRS FLRC F-modes support
@@ -140,23 +146,23 @@ Betaflight switched to **calendar-based versioning** (YYYY.M.PATCH) with release
 - Caddx camera gimbal support
 
 **Impact on builds:**
-- GPS module even more useful now (altitude hold, position hold — great for beginners!)
-- H7 FCs are now the clear standard (F4 limited to 4kHz PID loop)
-- Consider adding a magnetometer/compass if your FC has one (enables position hold)
+- GPS can support altitude and position hold with the relevant build options and sensors.
+- H7 offers CPU headroom. On F4, 4 kHz is a conservative starting point and the usable rate depends on the target, enabled features and scheduler load.
+- For GPS-based Position Hold, configure a suitable altitude source and verify that the aircraft has a usable heading. [Betaflight build options](https://betaflight.com/docs/wiki/guides/current/Build-Options)
 
 ### 4. RadioMaster TX15 / TX15 Max (New Radio)
 
-| Radio | Price | Notes |
-|-------|-------|-------|
-| **RadioMaster TX15** | ~$120 | Color touchscreen, full-size gimbals, ELRS built-in |
-| **RadioMaster TX15 Max** | ~$139 | Premium version, hall sensors, same form factor |
+| Radio | Manufacturer list price (USD, December 2026) | Notes |
+|-------|----------------------------------------------|-------|
+| **RadioMaster TX15** | [$153.99](https://radiomasterrc.com/products/tx15-radio-controller-elrs-m2) | Color touchscreen, full-size gimbals, ELRS built-in |
+| **RadioMaster TX15 Max** | [$219.99](https://radiomasterrc.com/products/tx15-max-radio-controller-elrs-m2) | Premium version, hall sensors, same form factor |
 
-**Where it fits:** Between the Zorro ($100) and TX16S ($180). Boxer-style form factor with a color touchscreen. If you want full-size without TX16S bulk, this is the new pick.
+**Where it fits:** A smaller alternative to the TX16S with full-size gimbals and a colour touchscreen. Listed prices exclude Danish landed costs.
 
 **Updated radio recommendations:**
 - Budget: RadioMaster Pocket ($65) — unchanged
-- **Mid-range: RadioMaster TX15 Max ($139) — NEW PICK**
-- Premium: RadioMaster TX16S MKII ($180) — unchanged *(superseded September 2026 — see section D: the TX16S MK3 replaced it in January 2026)*
+- **Mid-range: RadioMaster TX15 Max ($219.99 manufacturer list price)**
+- Premium: RadioMaster TX16S MKII was the May pick. This guide switched to the TX16S MK3 in September 2026 after its January launch.
 
 ### 5. ESC Firmware: AM32 Growing
 
@@ -174,15 +180,15 @@ Betaflight switched to **calendar-based versioning** (YYYY.M.PATCH) with release
 
 | Category | Old (2025) Pick | 2026 Pick | Change Reason |
 |----------|----------------|-----------|---------------|
-| DJI Video (premium) | DJI O3 + Goggles 2 | **DJI O4 + Goggles 2** (or RC3) | O4 is current gen |
-| DJI Video (mid) | — | **DJI O3 (discounted)** | Previous gen = cheaper |
-| Mid-range radio | RadioMaster Zorro ($100) | **RadioMaster TX15 Max ($139)** | Better screen, same form factor |
-| Premium radio | RadioMaster TX16S MKII | **RadioMaster TX16S MK3** | H7 CPU, 5" screen, dual-band Gemini, same price |
-| Remote ID (DK) | Not required for DIY in A3 | **Plan for a module (€30-50)** | Proposed mandatory for 250g+ from 1 Jan 2027 |
-| ELRS firmware | ELRS 3.x | **ELRS 4.1** | 4.x broke from 3.x; 4.1 is a safe in-place upgrade |
-| Betaflight | 4.5 | **2026.6** | Rebuilt GPS Rescue, optical flow hold, modernised app |
-| FC processor | F7 recommended | **H7 recommended** | F4 limited, H7 is future |
-| GPS module | Optional | **Strongly recommended** | BF 2026.6 altitude/position hold, rebuilt GPS Rescue |
+| DJI Video (premium) | DJI O3 + Goggles 2 | **DJI O4 + compatible goggles** | O4 is current gen. Base O4 and O4 Wide need a regulated supply on 4S/6S. |
+| DJI Video (mid) | — | **DJI O3** | Previous generation |
+| Mid-range radio | RadioMaster Zorro ($100) | **RadioMaster TX15 Max ($219.99 manufacturer list price)** | Colour touchscreen and full-size gimbals |
+| Premium radio | RadioMaster TX16S MKII | **RadioMaster TX16S MK3 ELRS ($199.99 manufacturer list price)** | H7 CPU, 5-inch screen and Gemini Xrossband |
+| Remote ID (DK) | DIY A3 build exempt through 31 December 2026 | **Dronetag BS (€89 manufacturer list price)** | Active direct Remote ID required from 1 January 2027 for sensor-equipped drones with take-off mass of at least 250 g (BEK 1025 §4) |
+| ELRS firmware | ELRS 3.x | **ELRS 4.1.0 on a supported, matched TX/RX** | Verify exact hardware and compatibility before updating |
+| Betaflight | 4.5 | **2026.12.1** (previous stable 2026.6.2) | December release updates navigation and UART setup. The 2026.6 series rebuilt GPS Rescue. |
+| FC processor | F7 recommended | **H7 recommended** | More CPU headroom |
+| GPS module | Optional | **Optional for a beginner build** | Enables GPS-based features with the required configuration and sensors |
 
 ---
 
@@ -193,25 +199,25 @@ Betaflight switched to **calendar-based versioning** (YYYY.M.PATCH) with release
 - **Battery tech** — standard LiPo, no solid-state yet for FPV, same brands
 - **Propeller options** — Gemfan 51466, HQProp, Ethix all still standard
 - **Soldering equipment** — Pinecil V2 still best value
-- **Budget tier pricing** — still approximately $500-600 all-in for a budget build
+- **Budget tier pricing** — see the itemized [budget tier](./BUDGET-TIERS.md). Its EUR subtotal covers listed aircraft parts, packs and gear. Check which power supplies, radio batteries and compliance costs you need to budget separately.
 - **ExpressLRS dominance** — still the clear winner for radio protocol
-- ~~**Regulations** — no major 2026 EASA/Danish changes confirmed~~ — **superseded, see section A above.** Denmark has a Remote-ID mandate for 250 g+ proposed for 1 Jan 2027, and DK-STS-03 (a Specific-category scenario, irrelevant to hobby flying) expired 1 Jan 2026. The "EASA privately-built framework" once listed here was unsourceable and has been retracted — see section A.
+- **Regulations** — the adopted Danish Remote ID requirement for sensor-equipped drones with a take-off mass of at least 250 g takes effect on 1 January 2027 (BEK 1025 §4). DK-STS-03 expired on 1 January 2026. See section A.
 
 ---
 
 ## Action Items for Your Build
 
-If ordering parts NOW (September 2026):
+If you're ordering parts now:
 
 1. **FC:** Buy H7-based if available in your price range (SpeedyBee/Mamba H7 stacks)
-2. **ELRS:** All current HappyModel/RadioMaster/BetaFPV receivers are ESP-based — safe to buy, just flash to ELRS 4.1
-3. **Video:** DJI O4 for premium, O3 for mid-range (likely discounted), analog unchanged for budget
-4. **Radio:** RadioMaster TX15 Max is the mid-range value pick; **TX16S MK3** is the premium pick (the MKII it replaced is previous-gen)
-5. **Betaflight:** Add a GPS module to your build — altitude/position hold is in Betaflight, and 2026.6 rebuilt GPS Rescue (huge for learning!)
-6. **GPS:** BN-220 or BN-880 (with compass) — $12-18, enables RTH and position hold
+2. **ELRS:** Check the exact TX/RX targets and RF mode. Use a matched 3.x setup or upgrade both ends to compatible 4.x firmware using the checks above.
+3. **Video:** DJI O4 for premium, DJI O3 for mid-range, and analog for budget. For O4 or O4 Wide on 4S/6S, verify the regulated 3.7–13.2 V supply and its current capacity.
+4. **Radio:** RadioMaster TX15 Max is the smaller full-size-gimbal option. **TX16S MK3** is the premium pick.
+5. **Betaflight:** This guide recommends starting with 2026.12.1 or staying on 2026.6.2 for a few weeks. Back up first and configure from scratch when moving between release series.
+6. **GPS:** Optional. For GPS-based Position Hold, verify the build options, altitude source and heading. For GPS Rescue, verify stable navigation, a valid home point and heading, and safe return settings. [Betaflight GPS Rescue](https://betaflight.com/docs/wiki/guides/current/GPS-Rescue)
 
-7. **Remote ID:** budget €30-50 for an external module and account for its weight — Denmark looks set to require it on 250g+ drones from 1 Jan 2027
+7. **Remote ID:** Budget **€89 manufacturer list price** for the Dronetag BS and account for its installed weight. Under BEK 1025 §4, this guide's camera-equipped 5-inch build requires active direct Remote ID from 1 January 2027 outside the approved-area exemptions.
 
-**Biggest impact for beginners:** altitude hold and position hold (Betaflight 2025.12, refined through 2026.6) make a GPS module essentially mandatory. It's $12-18 and gives you a safety net while learning.
+**Before your first flight:** Verify Betaflight's RC-loss behaviour on the bench with props off. Stage 2 Drop disarms. Select Stage 2 GPS Rescue if you want Rescue to handle RC loss, and test the Rescue switch separately in suitable conditions. [Betaflight Failsafe](https://betaflight.com/docs/wiki/guides/current/Failsafe)
 
-**Biggest impact overall:** the proposed Danish Remote-ID mandate. Everything else here is a firmware flash or a nicer radio; that one changes what has to be bolted to your airframe.
+**The biggest change to the parts list** is Denmark's adopted direct Remote ID requirement for this build from 1 January 2027.

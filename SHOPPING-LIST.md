@@ -2,9 +2,9 @@
 
 Copy-paste shopping lists for each budget tier, restricted to **European and Asian vendors that ship to Denmark**. Check current prices before ordering — these are approximate as of 2025-2026 (see [2026-UPDATES.md](./2026-UPDATES.md) for latest changes).
 
-> **Currency note:** Prices below are USD equivalents. At EU shops you'll typically pay roughly the same number in EUR (VAT-inclusive). AliExpress prices include VAT under the IOSS system for orders under €150, so no surprise customs fees at DK delivery.
+> **Currency note:** Item prices and totals are USD equipment estimates, except for the separately priced Remote ID module. Radio rows marked manufacturer list price exclude Danish landed costs. Add transmitter batteries, delivery costs and the €89 Dronetag BS where required.
 >
-> **Search-link companion:** See [SHOPPING-LINKS-EU.md](./SHOPPING-LINKS-EU.md) for direct clickable AliExpress / Amazon.de / EU-shop search links for every component below.
+> **Search-link companion:** [SHOPPING-LINKS-EU.md](./SHOPPING-LINKS-EU.md) covers selected budget and mid-range items and accessories. [SHOPPING-LIST-ALIEXPRESS-QUAD.md](./SHOPPING-LIST-ALIEXPRESS-QUAD.md) lists the aircraft parts for all three tiers.
 
 ---
 
@@ -40,24 +40,24 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 | **T-Motor Official** | China | T-Motor premium motors, ESCs | Ships internationally |
 | **DJI Store (EU)** | EU site, ships from EU | DJI O4 Air Unit, Goggles 2/3, Avata | EU pricing, fast DK delivery |
 
-> **Why no US shops?** This list is restricted to EU and Asian vendors that reliably ship to Denmark with reasonable shipping cost and no surprise customs/import fees. US-based FPV retailers have great selection but charge expensive international shipping and risk duty/VAT charges on delivery to DK.
+> **Why no US shops?** This list focuses on European and Asian vendors that ship to Denmark. Check actual dispatch origin and landed costs for non-EU orders.
 
 ---
 
 ## Budget Build Shopping List
 
-### The Quad ($280–340)
+### The Quad ($366)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 1 | Source One V5 Frame Kit (5") | 1 | $35 | TBS direct, AliExpress |
-| 2 | SpeedyBee F405 V4 Stack (FC + 50A ESC) | 1 | $70 | SpeedyBee official, n-Factory.de, AliExpress |
-| 3 | Emax Eco II 2306 2400KV motors | 4 | $48 | n-Factory.de, AliExpress |
-| 4 | Gemfan 51466 V2 props (5 pack CW+CCW) | 2 packs | $24 | FPV24, Amazon.de, AliExpress |
-| 5 | SpeedyBee TX800 VTX (800mW rated — run at 25mW on a legal channel, see REGULATIONS.md) | 1 | $20 | SpeedyBee official, n-Factory.de, AliExpress |
+| 1 | TBS Source One V5 Frame Kit (5", 6 mm arms) | 1 | $35 | TBS direct, AliExpress |
+| 2 | SpeedyBee F405 V4 BLS 55A (BLHeli_S, 30.5×30.5 mm) | 1 | $70 | Discontinued by SpeedyBee. Check retailer stock at n-Factory.de or AliExpress |
+| 3 | Emax Eco II 2306 2400KV motors (4S) | 4 | $48 | n-Factory.de, AliExpress |
+| 4 | Gemfan 51466 V2 props (verify seller pack size) | 10 quad sets | $24 | FPV24, Amazon.de, AliExpress |
+| 5 | SpeedyBee TX800 VTX (800 mW rated, regulated 3.7–5 V input, MMCX, never raw 4S) | 1 | $20 | SpeedyBee official, n-Factory.de, AliExpress |
 | 6 | Foxeer Razer Mini camera | 1 | $20 | n-Factory.de, AliExpress |
 | 7 | RadioMaster RP3 V2 ELRS 2.4GHz receiver (antenna diversity, 2x ext. ant.) | 1 | $20 | Rotorama, BangGood, AliExpress |
-| 8 | TBS Triumph RHCP antenna (SMA or MMCX) | 1 | $12 | TBS direct, n-Factory.de |
+| 8 | TBS Triumph RHCP SMA antenna (optional replacement for the stock antenna, via TX800 MMCX-to-SMA pigtail) | 1 | $12 | TBS direct, n-Factory.de |
 | 9 | CNHL Black Series 1300mAh 4S 100C (XT60) | 3 | $66 | n-Factory.de, Amazon.de |
 | 10 | Low ESR capacitor (35V 1000uF) | 2 | $4 | Reichelt.de, Amazon.de, AliExpress |
 | 11 | BN-220 GPS module | 1 | $14 | Amazon.de, AliExpress (no EU FPV shop checked stocks it) |
@@ -69,23 +69,27 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 | 17 | PET expandable mesh sleeve assortment (2/4/6/8/10mm) | 1 kit | $6 | Amazon.de, AliExpress |
 | | **Subtotal (Quad)** | | **~$366** | |
 
-### Support Equipment ($210–275)
+For licence-exempt analog video, verify conformity, occupied bandwidth within **5725–5875 MHz** and the guide limit of **25 mW e.i.r.p.** A 25 mW menu setting with 2 dBi net antenna gain is about 40 mW e.i.r.p. See [REGULATIONS.md](./REGULATIONS.md).
+
+### Support Equipment ($212)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 17 | RadioMaster Pocket (ELRS 2.4GHz) | 1 | $70 | RadioMaster official, n-Factory.de |
+| 17 | RadioMaster Pocket (ELRS 2.4 GHz, Hall gimbals, two 18650 cells sold separately) | 1 | $70 | RadioMaster official, n-Factory.de |
 | 18 | Eachine EV800D goggles (analog, box style) | 1 | $70 | BangGood, AliExpress |
-| 19 | ToolkitRC M6 charger (150W, XT60 input) | 1 | $40 | n-Factory.de, AliExpress |
-| 20 | 12V/10A DC power supply for charger | 1 | $20 | Reichelt.de, Amazon.de |
+| 19 | ToolkitRC M6 charger (150 W, 7–28 V DC, XT60 input) | 1 | $40 | n-Factory.de, AliExpress |
+| 20 | 12 V / 10 A DC power supply for M6 (120 W input ceiling) | 1 | $20 | Reichelt.de, Amazon.de |
 | 21 | LiPo safe bag (large) | 1 | $12 | Amazon.de, AliExpress |
 | | **Subtotal (Support)** | | **~$212** | |
 
-### Soldering Kit ($55–80)
+The 12 V supply provides up to 120 W to the M6, with less available at the battery after losses. A 4S 1300 mAh pack needs about 22 W near full charge at 1C (16.8 V × 1.3 A).
+
+### Soldering Kit ($91 starting from scratch)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
 | 22 | [Pinecil V2 soldering iron](https://eleshop.eu/pinecil-smart-mini-portable-soldering-iron.html) | 1 | $26 | Eleshop.eu, Amazon.de |
-| 23 | USB-C PD power supply (65W+) | 1 | $20 | Amazon.de |
+| 23 | Compatible USB-C PD power supply (65 W recommended) and cable | 1 | $20 | Amazon.de |
 | 24 | Kester 44 solder 63/37 0.8mm (1oz) | 1 | $12 | Amazon.de, Reichelt.de |
 | 25 | MG Chemicals no-clean flux paste | 1 | $10 | Amazon.de, AliExpress |
 | 26 | Solder wick 2.5mm | 1 | $5 | Amazon.de, AliExpress |
@@ -95,51 +99,51 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 
 ### **BUDGET TOTAL: ~$669**
 
-> Why this differs from [BUDGET-TIERS.md](./BUDGET-TIERS.md)'s $511-643: this list itemises every consumable and piece of hardware (mesh sleeve, zip ties, standoffs, battery strap, pigtail) at single midpoint prices, whereas BUDGET-TIERS lumps hardware into one line and quotes ranges. Same build, finer granularity.
+> [BUDGET-TIERS.md](./BUDGET-TIERS.md) uses ranges and groups hardware. This $669 estimate itemises hardware and consumables. If you already own the compatible USB-C PD supply and cable, the budget soldering kit is $71 and the total falls to $649.
 
 ---
 
 ## Mid-Range Build Shopping List
 
-### The Quad ($340–420)
+### The Quad ($522)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 1 | GEPRC Mark5 Frame (5", HD compatible) | 1 | $50 | n-Factory.de, AliExpress |
-| 2 | SpeedyBee F7 V3 Flight Controller | 1 | $45 | SpeedyBee official, n-Factory.de |
-| 3 | T-Motor F55A Pro II 4-in-1 ESC (55A BL32, 30.5×30.5) | 1 | $75 | FlyingMachines (backorder), AliExpress — not Amazon.de, not n-Factory (stocks the AM32 Pro III) |
-| 4 | iFlight XING2 2306 1900KV motors (for 6S) | 4 | $60 | iFlight official, n-Factory.de, AliExpress |
-| 5 | Gemfan 51466 V2 props (5 pack CW+CCW) | 3 packs | $24 | n-Factory.de, AliExpress |
-| 6 | TBS Unify Pro32 Nano V1.1 VTX (run at 25mW on a legal channel; **5V input only (4.5–5.5V)** — power from the FC's 5V pad, never VBAT or 9V) | 1 | $36 | FPV24 (in stock), FlyingMachines (listed), Amazon.de |
+| 1 | GEPRC Mark5 Frame (5", HD compatible, 130 g, 5 mm arms) | 1 | $50 | n-Factory.de, AliExpress |
+| 2 | SpeedyBee F7 V3 Flight Controller | 1 | $45 | Discontinued by SpeedyBee. Check retailer stock at n-Factory.de |
+| 3 | T-Motor F55A Pro II 4-in-1 ESC (55 A, base 30.5×30.5 mm, legacy BLHeli_32) | 1 | $75 | FlyingMachines (listed out of stock, ask about backorder), AliExpress |
+| 4 | iFlight XING2 2306 1755KV motors (6S) | 4 | $60 | iFlight official, n-Factory.de, AliExpress |
+| 5 | Gemfan 51466 V2 props (verify seller pack size) | 10 quad sets | $24 | n-Factory.de, AliExpress |
+| 6 | TBS Unify Pro32 Nano 5G8 V1.1 VTX (5–13 V input, FC's regulated 5 V or 9 V pad, never raw 4S/6S, u.FL) | 1 | $36 | FPV24 (in stock in Sept 2026), FlyingMachines (listed), Amazon.de |
 | 7 | Caddx Ratel 2 camera | 1 | $30 | n-Factory.de, BangGood, AliExpress |
-| 8 | RadioMaster RP1 ELRS 2.4GHz receiver | 1 | $16 | RadioMaster official, n-Factory.de |
+| 8 | RadioMaster RP1 V2 ELRS 2.4GHz receiver | 1 | $16 | RadioMaster official, n-Factory.de |
 | 9 | Foxeer Lollipop V4 antenna (RHCP, **SMA**) | 1 | $14 | n-Factory.de, AliExpress |
 | 9a | TBS u.FL → SMA pigtail (Unify Nano is u.FL, not MMCX) | 1 | $6 | FPV24, FlyingMachines |
-| 10 | GNB 1500mAh 6S 120C (XT60) | 4 | $130 | n-Factory.de, Amazon.de |
+| 10 | GNB 1500mAh 6S 120C LiHV (XT60, charge to pack label) | 4 | $130 | n-Factory.de, Amazon.de |
 | 11 | Low ESR capacitor (35V 1000uF) | 2 | $4 | Reichelt.de, Amazon.de, AliExpress |
 | 12 | XT60 pigtail + M3 hardware + straps | 1 kit | $15 | n-Factory.de, AliExpress |
-| 13 | BN-220 GPS module (for altitude/position hold) | 1 | $14 | Amazon.de, AliExpress (no EU FPV shop checked stocks it) |
+| 13 | BN-220 GPS module (requires supported targets and configuration for navigation modes) | 1 | $14 | Amazon.de, AliExpress (no EU FPV shop checked stocks it) |
 | 14 | Buzzer (5V, with wire) | 1 | $3 | AliExpress, Amazon.de |
 | | **Subtotal (Quad)** | | **~$522** | |
 
-### Support Equipment ($250–370)
+### Support Equipment ($498.99)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 15 | RadioMaster TX15 Max (ELRS, hall gimbals, color screen) | 1 | $139 | RadioMaster official, n-Factory.de |
-| 16 | Skyzone Cobra X V2 goggles (OLED, analog) | 1 | $180 | FlyingMachines.de, AliExpress |
-| 17 | ToolkitRC M7 charger (200W) | 1 | $50 | n-Factory.de, AliExpress |
-| 18 | XT60 DC power supply (24V/10A) | 1 | $25 | Reichelt.de, Amazon.de |
+| 15 | RadioMaster TX15 Max (ELRS LBT, Hall gimbals, battery sold separately) | 1 | $219.99 (manufacturer list) | RadioMaster official, n-Factory.de |
+| 16 | Skyzone Cobra X V2 goggles (1280×720 LCD, analog) | 1 | $180 | FlyingMachines.de, AliExpress |
+| 17 | ToolkitRC M7 charger (200 W, 7–28 V DC input) | 1 | $50 | n-Factory.de, AliExpress |
+| 18 | 24 V / 10 A DC power supply with XT60 output (M7) | 1 | $25 | Reichelt.de, Amazon.de |
 | 19 | LiPo safe bag (large) | 1 | $12 | Amazon.de, AliExpress |
 | 20 | Smoke stopper (XT60 inline) | 1 | $12 | n-Factory.de, AliExpress |
-| | **Subtotal (Support)** | | **~$418** | |
+| | **Subtotal (Support)** | | **~$498.99** | |
 
-### Soldering Kit ($90–110)
+### Soldering Kit ($129 starting from scratch)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
 | 21 | [Pinecil V2 soldering iron](https://eleshop.eu/pinecil-smart-mini-portable-soldering-iron.html) | 1 | $26 | Eleshop.eu, Amazon.de |
-| 22 | USB-C PD power supply (65W+) | 1 | $20 | Amazon.de |
+| 22 | Compatible USB-C PD power supply (65 W recommended) and cable | 1 | $20 | Amazon.de |
 | 23 | Kester 44 solder 63/37 0.8mm (4oz) | 1 | $18 | Amazon.de, Reichelt.de |
 | 24 | Amtech NC-559-V2 flux | 1 | $12 | Amazon.de, AliExpress |
 | 25 | Solder wick 2.5mm | 1 | $5 | Amazon.de, AliExpress |
@@ -149,46 +153,47 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 | 29 | Kapton tape (10mm) | 1 | $5 | Amazon.de, AliExpress |
 | | **Subtotal (Solder)** | | **~$129** | |
 
-### **MID-RANGE TOTAL: ~$1,069**
+### **MID-RANGE TOTAL: ~$1,149.99**
 
 ---
 
 ## Premium Build Shopping List
 
-### The Quad ($550–700)
+### The Quad ($742)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 1 | ImpulseRC Apex 5" HD frame | 1 | $90 | ImpulseRC direct (UK), AliExpress |
+| 1 | ImpulseRC Apex 5" HD frame (5.5 mm arms) | 1 | $90 | ImpulseRC direct (UK), AliExpress |
 | 2 | Diatone Mamba F722 MK4 FC | 1 | $55 | Rotorama, n-Factory.de, AliExpress |
-| 3 | T-Motor F55A Pro II 4-in-1 ESC (55A BL32, 30.5×30.5) | 1 | $75 | FlyingMachines (backorder), AliExpress — not n-Factory (stocks the AM32 Pro III) |
-| 4 | T-Motor Velox V2 2306 1900KV motors | 4 | $80 | T-Motor official, n-Factory.de, AliExpress |
+| 3 | T-Motor F55A Pro II 4-in-1 ESC (55 A, base 30.5×30.5 mm, legacy BLHeli_32) | 1 | $75 | FlyingMachines (listed out of stock, ask about backorder), AliExpress |
+| 4 | T-Motor Velox V2306 V2 1950KV motors (5–6S, paired here with 6S) | 4 | $80 | T-Motor official, n-Factory.de, AliExpress |
 | 5 | HQProp 5x4.3x3 V2S (5 pack) | 3 packs | $25 | n-Factory.de, AliExpress |
 | 6 | Ethix S5 props (5 pack) | 2 packs | $20 | n-Factory.de, AliExpress |
-| 7 | DJI O4 Air Unit (VTX + camera + 4K recording) | 1 | $130 | DJI Store (EU), FlyingMachines.de |
-| 8 | RadioMaster RP3 ELRS 2.4GHz receiver (diversity) | 1 | $20 | RadioMaster official, n-Factory.de |
-| 9 | TBS Triumph Pro antenna (RHCP) | 1 | $18 | TBS direct, n-Factory.de |
+| 7 | DJI O4 Air Unit (base, VTX + camera + antenna + 4K recording) | 1 | $130 | DJI Store (EU), FlyingMachines.de |
+| 8 | RadioMaster RP3 V2 ELRS 2.4GHz receiver (diversity) | 1 | $20 | RadioMaster official, n-Factory.de |
 | 10 | Tattu R-Line V4 1300mAh 6S 130C (XT60) | 5 | $190 | n-Factory.de, FlyingMachines.de, Amazon.de |
 | 11 | Low ESR capacitor (35V 1000uF) | 2 | $4 | Reichelt.de, Amazon.de, AliExpress |
 | 12 | BN-220 GPS module | 1 | $14 | Amazon.de, AliExpress (no EU FPV shop checked stocks it) |
 | 13 | TPU 3D-printed mounts (antenna, GPS, GoPro) | 1 set | $15 | AliExpress (or print own) |
 | 14 | Premium M3 titanium hardware kit | 1 | $15 | n-Factory.de, AliExpress |
 | 15 | Battery straps (Ethix power strap) | 3 | $9 | n-Factory.de, AliExpress |
-| | **Subtotal (Quad)** | | **~$760** | |
+| | **Subtotal (Quad)** | | **~$742** | |
 
-### Support Equipment ($500–650)
+Use a regulated **3.7–13.2 V** rail with adequate current capacity for the base DJI O4 or O4 Wide. Raw 4S (16.8 V full) and 6S (25.2 V full) exceed spec. The O4 Pro is rated **7.4–26.4 V**. Verify the FC connector pinout and supply.
+
+### Support Equipment ($604.99)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
-| 16 | RadioMaster TX16S MK3 (ELRS Gemini dual-band, H7, hall gimbals) | 1 | $180 | RadioMaster official, n-Factory.de |
+| 16 | RadioMaster TX16S MK3 (ELRS Gemini Xrossband, Hall gimbals, battery sold separately) | 1 | $199.99 (manufacturer list) | RadioMaster official, n-Factory.de |
 | 17 | DJI Goggles 2 | 1 | $310 | DJI Store (EU), FlyingMachines.de |
-| 18 | ISDT D2 Mark II charger (dual 200W) | 1 | $75 | n-Factory.de, Amazon.de |
-| 19 | Mean Well 24V/15A power supply | 1 | $35 | Reichelt.de, Amazon.de |
+| 18 | ISDT D2 Mark II charger (100–240 V AC, two independent channels sharing 200 W total) | 1 | $75 | n-Factory.de, Amazon.de |
 | 20 | LiPo safe bag (large) | 2 | $20 | Amazon.de, AliExpress |
-| 21 | Parallel charging board (XT60, 6S) | 1 | $15 | n-Factory.de, AliExpress |
-| | **Subtotal (Support)** | | **~$635** | |
+| | **Subtotal (Support)** | | **~$604.99** | |
 
-### Soldering Kit ($100–130)
+Balance-charge one pack per D2 channel. A parallel board ties packs together and can pass high equalisation current when pack voltages differ.
+
+### Soldering Kit ($196 in listed tools)
 
 | # | Item | Qty | Est. Price | Where to Buy |
 |---|------|-----|-----------|--------------|
@@ -204,13 +209,15 @@ Copy-paste shopping lists for each budget tier, restricted to **European and Asi
 | 31 | Smoke stopper (XT60 inline) | 1 | $12 | n-Factory.de, AliExpress |
 | | **Subtotal (Solder)** | | **~$196** | |
 
-### **PREMIUM TOTAL: ~€1,450**
+### **PREMIUM TOTAL: ~$1,542.99**
+
+Use a compatible power supply and cable for the iron. Budget for these if your iron kit omits them and you do not already own them.
 
 ---
 
 ## Quick-Add Accessories (All Tiers)
 
-These are often forgotten but important. All available from Amazon.de or AliExpress:
+These are often forgotten but important. Check EU FPV shops, Amazon.de or AliExpress for accessories and the manufacturer for Remote ID.
 
 | Item | Price | Why |
 |------|-------|-----|
@@ -218,13 +225,15 @@ These are often forgotten but important. All available from Amazon.de or AliExpr
 | Silicone wire assortment (20-28 AWG) | $15 | Motor extensions, custom wiring |
 | Heat shrink tubing assortment | $8 | Insulation, clean builds |
 | Double-sided foam tape (3M VHB) | $8 | Mounting FC, GPS, RX |
-| Remote ID module (DroneTag Mini or Aerobits) | $35-55 | **Mandatory planning for 250g+ DK builds from Jan 2027** (proposed law); power from 5V BEC, ~8g added weight |
+| [Dronetag BS](https://dronetag.com/products/bs) | €89 (manufacturer list) | Direct Remote ID, about 1 g bare board excluding antennas, 3.3–17 V input. Check [Part 6 conformity](https://help.dronetag.com/pdf/Dronetag_BS_DoC.pdf) for the installed module and configure the operator number. |
 | Battery voltage checker (cell monitor) | $8 | Quick field check without turning on quad |
 | Prop removal tool / 8mm wrench | $5 | Faster prop changes |
 | Small screwdriver set (hex 1.5, 2.0, 2.5mm) | $10 | Frame assembly, motor screws |
 | Threadlocker (Loctite Blue 242) | $6 | Motor screws, frame screws (prevents loosening from vibration) |
 | GoPro (used Hero 8/9/10) | $100–200 | HD footage — used market on eBay.de or Amazon.de Renewed |
-| Ammo can (for LiPo storage) | $15 | Fireproof storage container — Amazon.de or military surplus shops |
+| Ammo can (for LiPo storage) | $15 | Metal storage option. Use a purpose-built vented LiPo container for fire containment. A sealed ammo can can build pressure when a pack vents. |
+
+Until 31 Dec 2026 the old order applies. From 1 Jan 2027, [Danish Order 1025, § 4](https://www.retsinformation.dk/eli/lta/2026/1025) requires active direct Remote ID on sensor-equipped drones with a take-off mass of at least 250 g, including these camera-equipped builds, subject to approved model-flying and test/practice area exemptions. Add-on equipment must conform to Part 6 of the Annex to Delegated Regulation (EU) 2019/945.
 
 ---
 
@@ -237,7 +246,7 @@ If you can't buy everything at once:
 | 1 | Soldering kit (Eleshop.eu / Amazon.de) | Arrives in days, practice before parts arrive |
 | 2 | Radio TX from RadioMaster official or n-Factory.de | Use in simulator immediately (Velocidrone, Liftoff) |
 | 3 | Frame + FC + ESC + Motors + Props (AliExpress for cost, n-Factory.de for speed) | Core quad |
-| 4 | Battery + Charger + LiPo bag (n-Factory.de or Amazon.de — never air-ship LiPo from CN) | Power system |
+| 4 | Battery + Charger + LiPo bag (n-Factory.de or Amazon.de — buy from EU stock) | Power system |
 | 5 | VTX + Camera + Goggles (n-Factory.de, FlyingMachines.de, or DJI Store EU) | Video system |
 | 6 | Receiver (RadioMaster official or n-Factory.de) | Control link (bind to radio) |
 
@@ -260,6 +269,6 @@ If you can't buy everything at once:
 | **Eleshop.eu** | Best for Pinecil | 3–5 days to DK | Pinecil, Pine64 products |
 | **Reichelt.de** | Best for industrial PSUs | 2–4 days to DK | Mean Well power supplies, capacitors, electronics |
 
-> **Important:** LiPo batteries ship much faster from Amazon.de / n-Factory.de / FlyingMachines.de / Rotorama because they can't air-ship from China. **Always buy batteries from EU stock.**
+> **Important:** Buy LiPo batteries from EU stock for easier delivery. Standalone packs may travel on cargo aircraft as dangerous goods, generally at no more than 30% state of charge and subject to carrier acceptance. [IATA lithium battery guidance](https://www.iata.org/en/programs/cargo/dangerous-goods/lithium-batteries)
 
-> **VAT/Import to Denmark:** Orders from AliExpress/BangGood under €150 include VAT at checkout via the IOSS system — no surprise customs fees at delivery. EU shop orders are VAT-inclusive at the listed price. No tier of this build will trigger Danish import duties when ordered through the recommended vendors.
+> **VAT/Import to Denmark:** IOSS handles VAT. Qualifying non-EU consignments worth up to €150 incur €3 per customs declaration item since 1 July 2026. A declaration item can group multiple identical goods. Above €150, ordinary tariffs apply. Toldstyrelsen lists a separate €2 handling fee per declaration item from 1 Nov 2026 regardless of value. Check where the goods ship from and allow for seller pass-through or carrier clearance fees. [EU customs duty](https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng) · [Toldstyrelsen](https://toldst.dk/borger/internethandel/nyt-gebyr-paa-e-handelsvarer-fra-lande-uden-for-eu)

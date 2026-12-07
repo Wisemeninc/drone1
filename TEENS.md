@@ -39,7 +39,7 @@ Everything in this guide is designed around that fact:
 - A repair stage so your first crash teaches you something instead of ending things
 - Real community at the end so you have people to fly with
 
-You don't need talent. You need patience and ~$150-300 of starter gear.
+You need patience. The simulator can be free, and the starter gear options below run from €110 for a kit to €286 for a separate setup with a charging bag.
 
 ---
 
@@ -49,8 +49,8 @@ You don't need talent. You need patience and ~$150-300 of starter gear.
 Stage 0  →  Stage 1  →  Stage 2  →  Stage 3  →  Stage 4  →  Stage 5
  sim       indoor      outdoor     repair      first       community
 (free)     whoop       micro       + tune      real        + racing
-           ($100)      ($200)                  build
-                                               ($500)
+           (€110–286)  (€75–240)               build
+                                               (see budget)
 ```
 
 Each stage takes weeks to months. **Don't skip stages.** Kids who jump straight to a 5" build crash it within an hour and lose interest. Kids who do the simulator + whoop path first build skills that transfer.
@@ -63,14 +63,15 @@ Each stage takes weeks to months. **Don't skip stages.** Kids who jump straight 
 
 | What | Cost | Notes |
 |------|-----:|-------|
-| **DRL Simulator** (Steam) | Free | Official Drone Racing League sim — solid free entry |
+| **[FPV SkyDive](https://store.steampowered.com/app/1278060/)** (Steam) | Free | Free-to-play base game |
+| **DRL Simulator** (Steam) | €8.19 | Paid option, [Danish Steam list price](https://store.steampowered.com/api/appdetails?appids=641780&cc=dk&filters=price_overview) checked December 2026 |
 | **FPV Freerider** | €5 | Cheapest paid sim, runs on almost any laptop |
 | **Velocidrone** | €18-20 | The "real" sim — what serious pilots actually use |
 | **Liftoff** | €18-20 | Best graphics, good freestyle feel |
 | **Game controller** | €23-37 | Any USB game controller works for a start (Xbox/PS pad, etc.) |
 
 **Day-one plan:**
-1. Download DRL Simulator (free) on a laptop
+1. Download the free FPV SkyDive base game on a laptop
 2. Plug in any game controller
 3. Try to hover for 10 minutes
 4. Try to fly through a gate
@@ -88,7 +89,7 @@ See [VIDEOS.md Section 2 — Simulator](./VIDEOS.md#2-simulator-practice-buy-rad
 
 **Goal:** Fly a real drone indoors safely. Build flight reflexes the sim can't teach.
 
-A **Tiny Whoop** is a 65-75mm ducted micro quadcopter (~25-35g). It bounces off walls, can't hurt people or pets, won't break furniture, and replacement parts cost $3-5. It's the most teen-friendly drone in existence.
+A **Tiny Whoop** is a small ducted micro quadcopter. Prop guards reduce contact risk. Fly in an enclosed space with permission, with faces, people and pets clear of the flight area.
 
 **Two paths:** (full shopping links in [SHOPPING-LINKS-EU.md small drones section](./SHOPPING-LINKS-EU.md#small-drones--whoops--cinewhoops-teen--first-time-builds))
 
@@ -100,7 +101,7 @@ If you have nothing yet and want one-box simplicity:
 |-----|-----:|----------|-----|
 | **BetaFPV Cetus Pro RTF** | €110-145 | Drone + radio + goggles | Most popular teen starter; built-in altitude hold to make first flights forgiving |
 | **BetaFPV Cetus X HD** | €230-275 | Drone + radio + HD goggles | Bigger jump in price but HD video; harder to justify as a first kit |
-| **DJI Neo** | €185-230 | Drone + app control | Ultra-safe palm-launch RTF with AI tracking — excellent no-goggles starter (see new links) |
+| **DJI Neo** | €185-230 | Drone + app control | Palm-launch option with tracking and no obstacle avoidance. Keep clear of the propellers and avoid grabbing it in flight. [DJI Neo FAQ](https://www.dji.com/dk/neo/faq) |
 
 **Honest note:** the cheap radio and goggles in the RTF kits are throwaway — they won't grow with you. You'll replace both within 6-12 months. Good for a "do I like this?" test, not a long-term investment.
 
@@ -110,11 +111,11 @@ If you're confident this is the hobby, skip RTF and buy gear you'll keep:
 
 | Item | Price | Notes |
 |------|-----:|-------|
-| **RadioMaster Pocket (ELRS)** | €60-75 | Real radio — you'll use this for everything, even your 5" build later |
-| **BetaFPV Meteor75 (ELRS) BNF** | €85-100 | Best beginner whoop, durable, great parts support |
+| **RadioMaster Pocket (ELRS)** | €60-75 | Reusable on later builds. Budget separately for two 18650 cells if needed. |
+| **BetaFPV Meteor75 (ELRS) BNF** | €85-100 | Durable beginner whoop. [This model uses BT2.0](https://betafpv.com/products/meteor75-brushless-whoop-quadcopter-1s). |
 | **Eachine EV800D goggles** | €45-65 | Cheap analog box goggles for whoop |
-| **6× 1S 450mAh batteries + USB charger** | €28-37 | Enough for ~20 minutes of total fly time per charging session |
-| **Total** | **€220-275** | Nothing wasted — everything carries forward to bigger builds |
+| **6× 1S 450 mAh BT2.0 packs + USB charger** | €28-37 | Choose independent charge channels and the pack's labeled LiPo or LiHV profile. Six packs at 2–3 minutes each give 12–18 minutes. |
+| **Listed subtotal** | **€218–277** | **€227–286** with the €9 charging bag. Radio cells are separate. |
 
 **This is the path most experienced pilots wish they had taken.** You spend a bit more up front but never re-buy.
 
@@ -135,7 +136,7 @@ A whoop session = 5-10 short flights of 2-3 minutes each. You'll fly more in one
 
 **Goal:** Move outside on your family land. Real freedom, bigger drone, longer flights.
 
-**Since you have private land, this stage opens up early.** You don't have to wait for a club or worry about flying near strangers — your backyard is your training field.
+**Private land can be a good training spot if it meets the rules below.** When flying with goggles outdoors in Open, have an observer alongside you with unaided sight of the aircraft and clear communication with you.
 
 ### Outdoor micros that bridge whoop → 5"
 
@@ -143,29 +144,29 @@ These are 75mm-100mm quads with more power than indoor whoops, designed for outd
 
 | Drone | Size | Price | Notes |
 |-------|-----:|------:|-------|
-| **BetaFPV Pavo20 (DJI O3 / O4 Lite)** | 2" | €185-240 | Light outdoor cinewhoop, HD goggles compatible if you have DJI |
+| **BetaFPV Pavo20 series** | 2" | €185-240 | Light outdoor cinewhoop. Check the exact air unit and goggles compatibility. |
 | **Happymodel Mobula7/8** | 75-85mm | €75-120 | Whoop-sized but flies outdoors in calm conditions |
 | **BetaFPV Meteor85 (analog/ELRS)** | 85mm | €85-110 | Brushless outdoor micro, more power than the Meteor75 |
 | **Emax TinyHawk 4 / III** | 75-100mm | €85-130 | Very tough indoor/outdoor whoop |
 | **DJI Neo** (alternative) | RTF | €185-230 | Palm-launch cinematic option — see Stage 1 |
 
-**Recommended:** Start with Meteor75/85 outdoors on calm days. Upgrade to Pavo20 cinewhoop or 3" for HD video. All sub-250g friendly for simpler DK rules.
+**Recommended:** Pick an outdoor-eligible variant before buying. Check the exact model's C-class label or other eligibility. For a privately built drone, Open A1 requires under 250 g MTOM including payload and a maximum operating speed below 19 m/s. An unmarked commercial BNF can use the legacy A1 route under 250 g only if placed on the market before 1 January 2024. [Open-category eligibility](./REGULATIONS.md#important-legacydiy-drones-without-c-class-marking)
 
 ### What changes outdoors
 
 - **Real wind matters** — anything over 15 km/h will push a micro around
-- **Range becomes real** — your radio link can fail at distance, so set a failsafe (in BetaFlight: motor stop on signal loss)
-- **GPS Rescue helps** — add a small GPS module ($12-15) and configure return-to-home in BetaFlight 2026.6+ (GPS Rescue was rebuilt in 2026.6 and is meaningfully more precise than older versions)
+- **Set and test your failsafe** on the bench with props off. Betaflight Stage 2 Drop disarms on RC loss.
+- **GPS Rescue is optional.** Select it as Stage 2 if you want it to handle RC loss. Verify stable navigation, a valid home point and heading, and safe return settings. Test the Rescue switch separately in suitable conditions. Betaflight 2026.6 rebuilt GPS Rescue. [GPS Rescue guide](https://betaflight.com/docs/wiki/guides/current/GPS-Rescue)
 - **Batteries die faster** — outdoor flight uses more power; carry 6+ packs
 
 ### Critical rule for your private land
 
 Even on your own property, you must:
 
-- **Stay under 120m AGL** (legal limit in EU Open category)
-- **Check [droneregler.dk/dronezoner](https://www.droneregler.dk/dronezoner)** — your land might fall under an airport's controlled airspace regardless of who owns it
-- **Stay in visual line-of-sight (VLOS)** — don't fly over the property line where you can't see
-- **Be registered** (parent registers on your behalf if under 15 — see [Parents section](#parents--guardians-guide))
+- **Stay within 120 m of the closest point of the earth's surface** under the normal Open-category limit. See [the altitude rules](./REGULATIONS.md#altitude) for the narrow exceptions.
+- **Check [Dronezoner](https://www.droneregler.dk/dronezoner)** for airport and other restrictions on your land.
+- **Keep unaided visual line of sight (VLOS).** An observer beside you must maintain it if you fly with goggles and must be able to communicate clearly with you. The VLOS distance still applies. [Danish FPV rules](https://www.droneregler.dk/fpv-droneflyvning-med-kamerabriller)
+- **Meet the pilot-age and competency rules** and make sure the operator is registered where required. See the [parents section](#parents--guardians-guide).
 
 ---
 
@@ -187,16 +188,16 @@ This stage takes 2-3 months of casual repair and tinkering. By the end you'll kn
 - How to set up flight modes (angle, horizon, acro)
 - How to read battery voltage and know when to land
 
-### Tools you'll need (~€75 total)
+### Tools you'll need (€72 for the listed kit)
 
 | Tool | Price | Why |
 |------|-----:|-----|
-| **Pinecil V2 soldering iron** | €28 | Tiny, USB-C powered, perfect entry iron |
+| **Pinecil V2 soldering iron** | €28 | Compact. Budget separately for a compatible supply and cable if needed. PINE64 recommends [65 W USB-C PD](https://wiki.pine64.org/wiki/Pinecil_Power_Supplies). |
 | **Solder wire (60/40 leaded, 0.8mm)** | €7 | Easier to learn than lead-free |
 | **Flux paste** | €5 | Makes soldering 10× easier |
 | **Hex drivers (1.5mm, 2.0mm, 2.5mm)** | €9 | All FPV frame screws |
 | **Side cutters + tweezers** | €14 | Trim wires, hold parts |
-| **LiPo charging bag** | €9 | Fire safety, mandatory |
+| **LiPo charging bag** | €9 | Secondary containment. Reuse the same bag if you already bought it for Stage 1. |
 
 > **Soldering must be supervised by an adult until you're 14-15.** The iron is 350°C — that's a serious burn. Set up a dedicated table, use a stand, and never leave it powered on unattended.
 
@@ -230,24 +231,23 @@ That's typically **6-12 months** after starting the simulator.
 
 ### What to build
 
-**Don't build premium first.** Use the [Budget Build from BUDGET-TIERS.md](./BUDGET-TIERS.md#budget-build-500-630-all-in) — ~$500 all-in including radio, goggles, and tools (or less if you already have the radio and tools from Stages 1-3).
+**Don't build premium first.** See the [Budget Build in BUDGET-TIERS.md](./BUDGET-TIERS.md) for the itemized aircraft, packs and gear. The SpeedyBee F405 V4 BLS 55A stack uses BLHeli_S (Bluejay-flashable). SpeedyBee lists it as discontinued, though retailers may still have stock. Verify the ESC variant before flashing. [SpeedyBee product listing](https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/)
 
 | What | Price (incremental) | Notes |
 |------|-------------------:|-------|
-| Frame, FC, ESC, motors, props, VTX, camera | $200-280 | The actual quad. **The VTX must be set to 25mW on a legal channel in Denmark** — the budget build's TX800 is rated 800mW, which is illegal to transmit here. See [REGULATIONS.md](./REGULATIONS.md) |
+| Frame, FC, ESC, motors, props, VTX, camera | $200-280 | Verify that the occupied emission fits within 5725–5875 MHz and the installed system stays at or below 25 mW e.i.r.p. under this guide's conservative limit. The VTX menu shows conducted power, so account for antenna gain and cable loss. [RF rules](./REGULATIONS.md#video-transmitter-power-58ghz) |
 | Receiver + antenna | $25-35 | ELRS, matches your existing radio |
 | Batteries (3× 1300mAh 4S) | $60-75 | First three packs |
-| (Skip tools if you have them from Stage 3) | -$80 | |
-| **Incremental cost if you already have radio, goggles, soldering kit** | **~$285-390** | |
+| **Incremental aircraft and pack subtotal** | **$285–390** | Assumes you already have the radio, goggles, charger, tools and their supplies. |
 
-This is the realistic "first real build" cost when your earlier stages have funded the supporting gear.
+If you're starting without that gear, price it separately. The ToolkitRC M6 needs a compatible [7–28 V DC supply](https://download.toolkitrc.com/wp-content/uploads/2024/10/M6-Manual-V1.0-.pdf). Include the Pinecil supply and cable, radio batteries and Danish compliance costs as applicable.
 
 ### The build itself
 
 Follow [BUILD-GUIDE.md](./BUILD-GUIDE.md). The 11-step build order works for any age — kid or adult. The difference is:
 
 - **An adult should supervise the soldering steps** (steps 2, 4, 5, 6 of the build order)
-- **An adult should be present for first power-on with a smoke stopper** (a $5 inline fuse that prevents fires from short circuits)
+- **An adult should be present for first power-on.** Check polarity and shorts first, then use a smoke stopper to limit fault current.
 - **An adult should do the first arm/disarm test with props off**
 
 See [VIDEOS.md Section 3 — The Build](./VIDEOS.md#3-the-build-assembly--wiring) for build-along tutorial videos.
@@ -258,7 +258,7 @@ See [VIDEOS.md Section 3 — The Build](./VIDEOS.md#3-the-build-assembly--wiring
 
 **Goal:** Find your people. This is where the hobby becomes a passion.
 
-Flying alone in the backyard is fun. Flying with other people who get it is life-changing.
+Find a friend to fly with. If you're flying outdoors in Open with goggles, bring an observer who can stand alongside you, keep the drone in unaided sight and communicate clearly.
 
 ### Find a club
 
@@ -267,7 +267,7 @@ Flying alone in the backyard is fun. Flying with other people who get it is life
 
 ### Try drone racing
 
-- **[MultiGP](https://www.multigp.com/)** — the global drone racing league. Has youth/junior classes for under-16.
+- **[MultiGP](https://www.multigp.com/)** — the global drone racing league. Junior eligibility varies by event. The 2026 International Open junior race accepted pilots turning 14 that year or younger, subject to qualifying rules. [2026 race rules](https://www.multigp.com/io26/race-formats/)
 - **Local race events** — many model clubs run informal races; great low-pressure way to meet people.
 
 ### Create content
@@ -290,11 +290,11 @@ See [VIDEOS.md Section 8 — Inspiration](./VIDEOS.md#8-inspiration--what-youre-
 
 LiPo (lithium polymer) batteries can catch fire if mishandled. Real fires, real damage to your house. This is the most important safety rule in the hobby.
 
-- ✅ **Always charge inside a LiPo-safe bag.** Never on furniture or carpet.
+- ✅ **Charge intact packs on a nonflammable surface with secondary containment**, such as a LiPo-safe bag. Set the charger to the correct chemistry, cell count and pack maker's approved current. Balance-charge multi-cell packs.
 - ✅ **Never leave charging unattended.** Stay in the room.
 - ✅ **Store at storage voltage (3.8V/cell).** Never store fully charged for more than a day or two.
-- ✅ **A puffed/swollen pack is trash.** Dispose at a battery recycling center, never throw in regular trash.
-- ✅ **Never pierce or crush a LiPo.** If you crash and a pack looks damaged, put it in a metal bucket outside for a few hours before disposing.
+- ✅ **Never pierce or crush a LiPo.** **Stop using or charging any swollen or crash-damaged pack.** For a cooled damaged pack, follow the maker's instructions and contact your local hazardous-battery collection service before transporting it.
+- ✅ **Keep people away from a hot, hissing or smoking pack.** Do not handle it. [Damaged battery guidance](https://www.epa.gov/recycle/used-lithium-ion-batteries)
 - ❌ **Never charge in a car, in direct sun, or anywhere flammable.**
 
 **Watch this BEFORE charging your first pack:** [How to keep LiPos from burning down your house](https://www.youtube.com/watch?v=n3urBpFIBgY) — Joshua Bardwell
@@ -303,7 +303,7 @@ LiPo (lithium polymer) batteries can catch fire if mishandled. Real fires, real 
 
 - The tip is 350°C — instant serious burn
 - Always use a stand; never lay it down on the table
-- Solder fumes are toxic — open a window, use a small fan
+- Use source extraction at the solder joint, ventilate the room and keep your face out of the plume. Rosin flux fumes can cause asthma. [HSE guidance](https://www.hse.gov.uk/pubns/indg249.htm)
 - Eye protection (cheap safety glasses) when clipping wires — they fly
 - Wash hands after every session (solder contains lead)
 - **Under 14: adult must be at the table while you solder.** Not just in the house — at the table.
@@ -319,10 +319,10 @@ A 5" propeller spinning at 30,000+ RPM will cut fingers. Not "scrape." Cut.
 
 ### Flying safety
 
-- Set a failsafe in BetaFlight (motor stop on signal loss) — test it on the bench BEFORE flying
-- Set a battery voltage alarm (3.5V/cell minimum)
+- Verify Betaflight's RC-loss behaviour on the bench with props off. Stage 2 Drop disarms. If you select Stage 2 GPS Rescue, also test the Rescue switch separately in suitable conditions.
+- Set a landing warning around 3.5–3.6 V/cell and distinguish it from the typical 3.3 V/cell critical setting. [Betaflight battery guidance](https://betaflight.com/docs/wiki/app/power-tab)
 - Carry a fire extinguisher if you fly in dry grass conditions
-- Stay 30m from any people who haven't agreed to be near a drone
+- In Open A3, stay at least 150 m horizontally from residential, commercial, industrial and recreational areas. Plan the flight so no uninvolved person is endangered. If someone enters, apply the 1:1 height-to-horizontal-distance rule and stop as needed, no later than 30 m. [Danish Open-category guidance](https://www.droneregler.dk/lister/publikationer/2024/den-aabne-kategori)
 
 ---
 
@@ -374,35 +374,35 @@ Real STEM skills, not toy-level:
 - **Regulations** — drone law is real aviation law; learning it is genuinely educational
 - **Project management** — building a drone is a 20-step project requiring planning, parts sourcing, and patience
 
-### Cost reality (all €)
+### Cost reality by stage
 
-| Stage | Cumulative spend | Time investment |
-|-------|----------------:|----------------|
-| Stage 0 (sim) | €0-23 | 1-2 weeks |
-| Stage 1 (whoop kit) | €110-275 | 1-3 months |
-| Stage 2 (outdoor micro) | €185-260 (or already covered) | 2-6 months |
-| Stage 3 (repair tools) | +€75 | 2-4 months |
-| Stage 4 (first build) | +€280-370 incremental | 4-12 months |
-| Stage 5 (clubs, racing) | €45-185/year | ongoing |
+| Stage | Spend at this stage | Time investment |
+|-------|--------------------:|----------------|
+| Stage 0 (free sim) | €0–37 with an optional controller | 1–2 weeks |
+| Stage 1 (whoop kit or separate gear) | €110–286 | 1–3 months |
+| Stage 2 (outdoor micro) | €75–240 if buying one | 2–6 months |
+| Stage 3 (repair tools) | €72 listed, or €63 if you have the bag | 2–4 months |
+| Stage 4 (first build) | $285–390 for aircraft and packs with supporting gear already owned | 4–12 months |
+| Stage 5 (clubs, racing) | Check membership and event fees | Ongoing |
 
-Realistic total to a complete kit and first real build: **€650-950 over 12-18 months.** Most teens never get to Stage 4. That's fine — Stages 1-3 are a complete hobby on their own.
+See the worked euro budget below for a starter setup and first build. Stages 1–3 can be a complete hobby on their own.
 
-### The Danish legal requirement for under-15s
+### Danish operator registration and pilot age
 
-**Important:** Under Danish law (Trafikstyrelsen / droneregler.dk), a child under 15 cannot be the registered drone operator. **You, as the parent, must register on the child's behalf** using your MitID/NemID at [droneregler.dk](https://www.droneregler.dk/fritidsdroneflyvning/registrer-dig-som-privat-droneoperatoer).
+If you're applying on behalf of a child under 15, the parent or guardian uses their MitID to register as the operator. [Trafikstyrelsen operator registration](https://www.droneregler.dk/fritidsdroneflyvning/registrer-dig-som-privat-droneoperatoer)
 
-Source (direct quote from droneregler.dk):
-> *"Hvis du ansøger som privat person eller på vegne af et barn (under 15 år), skal du anvende dette link"* — *"If you apply as a private person OR ON BEHALF OF A CHILD (under 15), use this link."*
+Denmark's ordinary Open-category minimum pilot age is **15**, or **12** for drones under 250 g including payload. Below the applicable age, direct supervision requires a remote pilot aged **at least 16** who meets Article 8 competency requirements. The minimum age does not apply to a C0 toy in A1 or a privately built drone under 250 g including payload. Club operations can have different conditions under their authorisation. [EU 2019/947 Article 9](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-unmanned-aircraft-systems?erules-id=ERULES-1963177438-15484) · [BEK 1649 §6 through 31 December 2026](https://www.retsinformation.dk/eli/lta/2023/1649) · [BEK 1025 §8 from 1 January 2027](https://www.retsinformation.dk/eli/lta/2026/1025)
 
-At 15 the child can register themselves with their own MitID. Until then, you are the legal operator and are liable for damages.
+For the 500–700 g 5-inch quad, arrange direct supervision by a qualified pilot aged 16 or over until the teen reaches 15. Operator registration and pilot competency are separate requirements.
 
 ### What this means practically
 
 - The drone has YOUR operator number on it
 - Liability falls on YOU if anything goes wrong
-- Insurance is mandatory — check your household *ansvarsforsikring* covers drone flying; if not, separate drone insurance is ~€50-150/year
-- **You have private land**, which simplifies most of this — the child can fly without worrying about A3's 150m-from-residential rule, as long as the land itself is big enough that no uninvolved person is within range
-- Still must stay under 120m AGL and check [droneregler.dk/dronezoner](https://www.droneregler.dk/dronezoner) — your land could fall in restricted airspace regardless of ownership
+- Denmark requires **at least 0.75 million SDR** in third-party liability cover for this build. Household insurance works only if it covers the operation and required amount. Qualifying hobby drones under 250 g that cannot exceed 19 m/s still require insurance, with no minimum amount. Toy drones have separate exemptions. [BEK 1649 §4 as amended](https://www.retsinformation.dk/eli/lta/2025/527) · [BEK 1025 §6 from 1 January 2027](https://www.retsinformation.dk/eli/lta/2026/1025)
+- **Private land still follows Open A3 separation.** Keep at least 150 m horizontally from residential, commercial, industrial and recreational areas, and plan so that no uninvolved person is endangered.
+- Follow the normal 120 m limit measured from the closest point of the earth's surface and check [Dronezoner](https://www.droneregler.dk/dronezoner) before flying.
+- Keep this build's required flight logs for five years outside the model-club exemption. Show them to Trafikstyrelsen on request and also to police on request from 1 January 2027. From that date, this camera-equipped build needs active direct Remote ID outside approved-area exemptions. [BEK 1649 §5 through 31 December 2026](https://www.retsinformation.dk/eli/lta/2023/1649) · [BEK 1025 §§4, 7 from 1 January 2027](https://www.retsinformation.dk/eli/lta/2026/1025)
 
 See [REGULATIONS.md](./REGULATIONS.md) for the full legal picture.
 
@@ -426,17 +426,17 @@ The sweet spot is:
 |-----------|----------|
 | "I want a $1000 quad on day one" | No. Stage 0 first. |
 | "I want to fly without you supervising the iron" | Not until you're 14-15 and have practiced 10+ joints supervised |
-| "I want to fly over the neighbor's house" | Hard no. Privacy law in Denmark is strict. |
-| "I want to fly at the local park" | Only if it's clear of people and not in a drone no-fly zone (check map) |
-| "I want to add a 4k camera and fly higher than 120m" | No. 120m is the legal ceiling regardless. |
+| "I want to fly over the neighbor's house" | Follow the [Danish residential consent and notice rules](https://www.droneregler.dk/samtykkeregler-ved-droneflyvning) and the separation rules for your subcategory. |
+| "I want to fly at the local park" | An empty public park is still a recreational area. Keep 150 m away in A3. For an eligible A1 drone, check airspace and local rules for the site. |
+| "I want to add a 4k camera and fly higher than 120m" | The normal Open limit is 120 m from the closest point of the earth's surface. See the [altitude rules](./REGULATIONS.md#altitude) for the narrow exceptions. |
 
 ---
 
 ## Budget Reality (3 Tiers)
 
-Honest cost ranges for parent-sponsored entry, current 2026 prices (all in €):
+Planning estimates for parent-sponsored entry, in euros.
 
-### "Just Trying It" — €50-140 total
+### "Just Trying It" — €0–168 total
 
 - Free simulator on existing laptop
 - Optional: cheap USB game controller (€23)
@@ -444,26 +444,26 @@ Honest cost ranges for parent-sponsored entry, current 2026 prices (all in €):
 
 Outcome: Kid finds out if they actually like the hobby with minimal investment.
 
-### "Real Starter" — €220-275 total
+### "Real Starter" — €227–286 total
 
 - RadioMaster Pocket radio (ELRS) — €60-75
 - BetaFPV Meteor75 BNF (ELRS) — €85-100
 - Eachine EV800D analog goggles — €45-65
-- 6× 1S batteries + USB charger — €28-37
+- 6× 1S 450 mAh BT2.0 packs + compatible USB charger — €28–37
 - LiPo safety bag — €9
 
 Outcome: Real gear that survives Stage 1-2 and carries forward into a future 5" build. **Recommended starting point.**
 
-### "Committed Builder" — €650-950 total over 12 months
+### "Committed Builder" — €660–859 in listed gear
 
-- All of the above
-- Soldering tools (€75)
+- Real Starter setup (€227–286)
+- Remaining soldering tools (€63, with the bag already counted)
 - 5" budget build parts (€280-370)
 - Extra batteries, props, repair parts (€90-140)
 
-Outcome: A complete builder with real skills, a 5" outdoor quad, and the foundation to take the hobby anywhere — racing, cinematic, long-range, autonomous, professional.
+This estimate covers the listed gear. Price any separate outdoor micro, club fees, insurance, Remote ID, batteries for the radio and power supplies separately.
 
-> See [BUDGET-TIERS.md](./BUDGET-TIERS.md) (now €-based) for the full adult-build pricing structure.
+> See [BUDGET-TIERS.md](./BUDGET-TIERS.md) for the adult build prices (budget in EUR, mid-range and premium in USD).
 
 ---
 
@@ -511,10 +511,11 @@ Once you're ready for the next level:
 - [VIDEOS.md](./VIDEOS.md) — 115 curated tutorial videos across 21 sections
 - [REGULATIONS.md](./REGULATIONS.md) — Danish/EU drone law (read with parent)
 - [COMPONENTS.md](./COMPONENTS.md) — Every component category explained
-- [2026-UPDATES.md](./2026-UPDATES.md) — Latest 2026 changes — Betaflight 2026.6, ELRS 4.1, TX16S MK3, Danish Remote-ID
+- [2026-12-UPDATE.md](./2026-12-UPDATE.md) — December 2026 update: Remote ID law from 1 January 2027, pilot-age and insurance rules, corrections
+- [2026-UPDATES.md](./2026-UPDATES.md) — 2026 changes including Betaflight 2026.12.1 (2 December, previous stable 2026.6.2), ELRS 4.1, TX16S MK3 and Danish Remote ID
 
 ---
 
-*This page is written for ages 12-15 but the advice scales. A motivated 10-year-old with engaged parents can follow the same path; a 15-year-old with no supervision should start at Stage 0 and add an adult helper for soldering. Either way, the path is the same: sim → whoop → micro → repair → build → community.*
+*You can start the simulator and indoor stages at any age with suitable adult help. Before moving outdoors, check the aircraft's eligibility and the age, competency and direct-supervision rules above. Get an adult to help with soldering and first power-ups.*
 
 *Last updated: 2026-06-08.*

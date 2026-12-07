@@ -35,7 +35,7 @@ Curated videos covering every phase of your first 5" quad build — plus tiny wh
 
 ## 1. Soldering Skills
 
-Master soldering BEFORE your parts arrive. Practice on old electronics or a $5 practice board from Amazon.
+Practice before your parts arrive. Use a purpose-made practice board or a known low-voltage board isolated from all power and batteries. Skip mains power supplies, CRTs, microwave boards and other high-voltage assemblies, which can retain hazardous charge.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
@@ -56,12 +56,12 @@ Buy your radio and fly a simulator 10-20 hours BEFORE building. This saves hundr
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
 | 1 | [Best PC FPV Simulator — WE TRIED THEM ALL](https://www.youtube.com/watch?v=I7lUTEJM62g) | Joshua Bardwell | Comparison of all major sims — helps you pick between Velocidrone, Liftoff, etc. |
-| 2 | [How To FPV? (Part 2) Controller and Sim Setup — START Flying!](https://www.youtube.com/watch?v=dOwW6PFZU3Y) | Mr Steele | Connect your RadioMaster to PC and configure the sim — practical setup guide |
+| 2 | [How To FPV? (Part 2) Controller and Sim Setup — START Flying!](https://www.youtube.com/watch?v=dOwW6PFZU3Y) | Mr Steele | General controller and simulator setup from 2018. Use your radio's own USB instructions for model-specific steps. |
 | 3 | [Learn To Fly FPV In Under 24 Hours!](https://www.youtube.com/watch?v=Ou5i9zdyqn0) | Rotor Riot | Structured progression plan — what to learn first and time goals |
 | 4 | [Learn to fly an FPV drone TODAY (for total beginners)](https://www.youtube.com/watch?v=SpuXqNakP2A) | Joshua Bardwell | Complete beginner roadmap from purchase to flight |
 | 5 | [How To Fly ACRO Mode! Beginner Tutorial](https://www.youtube.com/watch?v=bAkfiphJFrU) | Magic FPV | Dedicated acro tutorial — stick inputs, orientation, practice drills |
 
-**Learning order:** Watch #1 to pick your sim, #2 to connect your radio, then #3 or #4 for learning structure. When you're comfortable hovering, watch #5 for acro.
+**Learning order** — watch #1 to pick your sim, use your radio's USB instructions with #2 for setup, then watch #3 or #4 for learning structure. When you're comfortable hovering, watch #5 for acro.
 
 ---
 
@@ -71,11 +71,11 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [How to Build a 5-Inch FPV Drone — Step-by-Step (For Beginners)](https://www.youtube.com/watch?v=S9dvDU5RmQU) | Joshua Bardwell | **Full build start-to-finish** with modern 2024 components (ELRS, DJI O3, F7 FC) — the single best build video |
+| 1 | [How to Build a 5-Inch FPV Drone — Step-by-Step (For Beginners)](https://www.youtube.com/watch?v=S9dvDU5RmQU) | FPV Geek | June 2025 build example with ELRS, DJI O3 and a DolphinRC F405 (STM32F4) stack. Pair the configuration chapter with Betaflight's setup guide for your firmware version. |
 | 2 | [My Perfect AOS 5.5 Build](https://www.youtube.com/watch?v=pKWRXOFKLmE) | Chris Rosser | Premium build with component selection reasoning — watch for "why" behind choices |
 | 3 | [Build a FPV Drone with NO SOLDERING! (Plug & Play DIY Kwad)](https://www.youtube.com/watch?v=9_m5FVllnVg) | Rotor Riot | Frame assembly and mechanical layout — great for understanding component placement |
 | 4 | [2022 Freestyle FPV Drone Build - Configuration and Setup](https://www.youtube.com/watch?v=5ke6LabvtGM) | Joshua Bardwell | Post-build software configuration — ports, receiver, motor direction, PID, OSD |
-| 5 | [Build a PRO FPV Racing Drone for ONLY $99 Full guide - 2018 UAVFUTURES $99 Build](https://www.youtube.com/watch?v=3YyNut36HO0) | UAVfutures | The legendary budget build that got thousands into the hobby — proves you don't need premium parts |
+| 5 | [Build a PRO FPV Racing Drone for ONLY $99 Full guide - 2018 UAVFUTURES $99 Build](https://www.youtube.com/watch?v=GFNGUDT_9_c) | UAVfutures | Historical budget build. The $99 price is from 2018. |
 | 6 | [Build: CL1 Build (with Le Drib)](https://www.youtube.com/watch?v=MPAoH3ukLWU) | Rotor Riot | Watch a top pilot's premium build choices alongside Rotor Riot pros |
 
 **Watch #1 all the way through before starting.** Keep it open on your phone/laptop as you build.
@@ -84,12 +84,14 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 ## 4. ExpressLRS Setup
 
+For current setup, start with the ExpressLRS 4.1.0 instructions for setting a binding phrase from the handset. Joshua Bardwell covers this in “ELRS 4.1 makes binding EASIER THAN EVER!” Match the transmitter and receiver's major version and RF mode.
+
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
 | 1 | [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A) | Joshua Bardwell | Complete ELRS concepts, flashing TX/RX, binding, and Betaflight integration |
 | 2 | [ExpressLRS Setup & Programming — Radiomaster USB UART](https://www.youtube.com/watch?v=1j8KprJAttQ) | Mads Tech | Hands-on flashing and programming ELRS receivers with USB UART |
-| 3 | [ELRS Complete Beginner Guide 2025](https://www.youtube.com/watch?v=N0ajKoef3qs) | Joshua Bardwell | The updated 2025 ELRS walkthrough — supersedes older versions |
-| 4 | [ExpressLRS 4.0 \| WHAT'S NEW / WHAT'S DIFFERENT](https://www.youtube.com/watch?v=za-_4OX8QJY) | Joshua Bardwell | Required if your TX/RX is on ELRS 4.0 — covers new features and migration |
+| 3 | [ELRS Complete Beginner Guide 2025](https://www.youtube.com/watch?v=N0ajKoef3qs) | Joshua Bardwell | Historical 2025 walkthrough for the core setup concepts. |
+| 4 | [ExpressLRS 4.0 \| WHAT'S NEW / WHAT'S DIFFERENT](https://www.youtube.com/watch?v=za-_4OX8QJY) | Joshua Bardwell | Background on the 4.0 migration. Use the 4.1.0 instructions for current binding steps. |
 
 **Written guide (better for step-by-step):** [Oscar Liang — How to Bind ExpressLRS Receivers](https://oscarliang.com/bind-expresslrs-receivers/) — covers all 6 binding methods.
 
@@ -107,17 +109,17 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [Build an FPV Drone — Part 5 — DJI O3 Video Transmitter](https://www.youtube.com/watch?v=kinmxuOnoUM) | Joshua Bardwell | DJI O3 Air Unit wiring, OSD config, and activation (process similar for O4) |
+| 1 | [Build an FPV Drone — Part 5 — DJI O3 Video Transmitter](https://www.youtube.com/watch?v=kinmxuOnoUM) | Joshua Bardwell | O3 wiring, OSD and activation. O3 and O4 share a harness wiring sequence, but cameras, mounts and supply limits vary by unit. See the O4 voltage note below. |
 | 2 | [DJI O4 Air Unit — The Dawn of a New Era?](https://www.youtube.com/watch?v=1SlN-tFDnN4) | Albert Kim | DJI O4 unboxing, setup, and performance comparison to O3 |
 | 3 | [DJI FPV Remote V3 & DJI O4 & O4 Pro — A Complete Overview & Setup Guide](https://www.youtube.com/watch?v=lG5Gz4M2cog) | Mads Tech | The most thorough O4/O4 Pro deep dive — remote, air unit, ecosystem integration |
-| 4 | [Sub250g FPV Drone Build - 04 - DJI O4 Lite Install and Setup](https://www.youtube.com/watch?v=1jtcI5UXcAU) | Joshua Bardwell | DJI O4 Lite installation on a sub-250g build — current Bardwell O4 reference |
+| 4 | [Sub250g FPV Drone Build - 04 - DJI O4 Lite Install and Setup](https://www.youtube.com/watch?v=1jtcI5UXcAU) | Joshua Bardwell | Base DJI O4 Air Unit installation on a sub-250 g build. |
 | 5 | [DJI N3 FPV Goggle Setup: Unboxing to binding](https://www.youtube.com/watch?v=1xluwfcn9B0) | Painless360 | Complete DJI goggles activation, firmware updates, binding, DVR settings |
 
 ### HDZero
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [Build an FPV drone in 2023 - HDzero Video Transmitter](https://www.youtube.com/watch?v=Rx0Eh42ztdc) | Joshua Bardwell | HDZero VTX install in a complete build — the go-to setup walkthrough |
+| 1 | [Build an FPV drone in 2023 - HDzero Video Transmitter](https://www.youtube.com/watch?v=zIdsJ5W3OZU) | Joshua Bardwell | HDZero VTX installation in the 2023 build series. |
 | 2 | [Switch to HDZero in 2025? V2 Goggles Mega-Review!](https://www.youtube.com/watch?v=Ig4-c6SgmQY) | Joshua Bardwell | Current state of HDZero in 2025 — HDZero Goggle 2 deep dive |
 
 ### Walksnail Avatar
@@ -130,7 +132,7 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [How to get Max Range with Analog FPV?](https://www.youtube.com/watch?v=3rsap8HdKKw) | FPV Channel | Power levels, channel selection, antenna choice, and range optimization |
+| 1 | [How to get Max Range with Analog FPV?](https://www.youtube.com/watch?v=3rsap8HdKKw) | Joshua Bardwell Livestream Clips | Analog link basics. In Denmark, use 25 mW EIRP as the conservative guide limit for 5725–5875 MHz. The VTX menu shows conducted power, so account for antenna gain and cable loss and check occupied bandwidth and equipment conditions. |
 | 2 | [Betaflight SmartAudio VTX Table Troubleshooting](https://www.youtube.com/watch?v=thR2XA_0PLM) | Joshua Bardwell | VTX tables, SmartAudio protocol, OSD power/channel control |
 
 ---
@@ -141,7 +143,7 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [How to Build a 5-Inch FPV Drone (config section)](https://www.youtube.com/watch?v=S9dvDU5RmQU) | Joshua Bardwell | Betaflight setup as part of the build — covers all basics |
+| 1 | [How to Build a 5-Inch FPV Drone — Step-by-Step (For Beginners)](https://www.youtube.com/watch?v=S9dvDU5RmQU) | FPV Geek | Configuration chapter from the June 2025 ELRS, DJI O3 and DolphinRC F405 build. Use Betaflight's setup guide for your installed firmware alongside it. |
 | 2 | [2022 Freestyle FPV Drone Build - Configuration and Setup](https://www.youtube.com/watch?v=5ke6LabvtGM) | Joshua Bardwell | Dedicated config walkthrough — ports, receiver protocol, motors, PID profiles, OSD |
 
 ### YouTube — Tuning Deep Dive
@@ -155,14 +157,14 @@ Watch these BEFORE you build. Then re-watch each section as you do it.
 
 ### Written Guides (More Current Than Videos — Updated 2025)
 
-These Oscar Liang guides are the **gold standard** reference — more detailed and up-to-date than any single video:
+Use the Betaflight Setup Guide and release notes for your installed firmware version. **2026.12.1** (2 December 2026) is current stable and **2026.6.2** is the previous stable. The guides below provide background for the versions they cover.
 
 | # | Title | What It Covers |
 |---|-------|---------------|
-| 1 | [Betaflight Setup Masterclass](https://oscarliang.com/betaflight-firmware-setup/) | Complete walkthrough of every Betaflight tab — last verified as updated Nov 2025 for BF 2025.12; tab layout changed in the modernised 2026.6 app, so expect cosmetic differences |
+| 1 | [Betaflight Setup Masterclass](https://oscarliang.com/betaflight-firmware-setup/) | Earlier setup workflow. With 2026.12 firmware, the Betaflight App's Ports tab is an overview and each feature assigns its own UART. Back up before upgrading and check each setting as on a fresh setup, because several groups reset. |
 | 2 | [How to Flash Betaflight Firmware](https://oscarliang.com/flash-update-betaflight/) | Firmware flashing, Cloud Build, DFU mode, driver troubleshooting |
 | 3 | [Betaflight Tuning In 10 Simple Steps](https://oscarliang.com/fpv-drone-tuning/) | No-blackbox tuning — P/D balance, feedforward, filters, dynamic idle |
-| 4 | [GPS Rescue Setup (Return to Home)](https://oscarliang.com/setup-gps-rescue-mode-betaflight/) | Hardware selection, wiring, config, failsafe, field testing |
+| 4 | [GPS Rescue Setup (Return to Home)](https://oscarliang.com/setup-gps-rescue-mode-betaflight/) | Betaflight 4.5 background on hardware, wiring and testing. Follow the Betaflight GPS Rescue guide for your installed firmware. |
 | 5 | [ExpressLRS Setup Guide](https://oscarliang.com/setup-expresslrs-2-4ghz/) | Complete ELRS 2.4GHz setup — hardware, flashing, binding, Betaflight config |
 
 ---
@@ -174,9 +176,9 @@ These Oscar Liang guides are the **gold standard** reference — more detailed a
 | 1 | [How Long Should You Practice In Sim Before Flying 5" For the First Time?](https://www.youtube.com/watch?v=cIzrdlMhaOM) | Joshua Bardwell | How many sim hours you need — sets realistic expectations |
 | 2 | [How To FPV — FASTEST WAY — First Purchase? (Part 1)](https://www.youtube.com/watch?v=HKhzd--jVbQ) | Mr Steele | Mr Steele's recommended path into FPV — buying order and learning structure |
 | 3 | [How To FPV — The KEY to becoming a BETTER PILOT (Part 3)](https://www.youtube.com/watch?v=wcCk9VMq2AY) | Mr Steele | Improving stick control and developing flow |
-| 4 | [Betaflight 4.3 Failsafe Tab \| COMPLETE WALKTHROUGH PART 8](https://www.youtube.com/watch?v=Il965t3Yp8g) | Joshua Bardwell | Every failsafe setting explained — must-watch before any maiden |
+| 4 | [Betaflight 4.3 Failsafe Tab \| COMPLETE WALKTHROUGH PART 8](https://www.youtube.com/watch?v=Il965t3Yp8g) | Joshua Bardwell | Historical 4.3 walkthrough. Verify your configured failsafe using the docs for your installed firmware before the maiden. |
 
-> Also set up GPS Rescue (Section 18) before your first long-range flight.
+> In Danish Open A3, fly the privately built 5-inch quad with A1/A3 competency and liability insurance, at least 150 m horizontally from residential, commercial, industrial and recreational areas, and with no uninvolved people endangered. For goggle FPV, an observer alongside you must maintain unaided visual contact and communicate with you. Verify your failsafe before flying (Section 18).
 
 ---
 
@@ -234,7 +236,7 @@ iNav is for when you want your quad to fly itself — waypoints, return-to-home,
 | 2 | [INAV Flight Modes explained for beginners (2026)](https://www.youtube.com/watch?v=n3zHCPcjaAg) | Painless360 | All flight modes including GPS NAV (RTH, waypoints), arming, VTOL, OSD |
 | 3 | [My Top INAV Pro Tips for 2026](https://www.youtube.com/watch?v=nnTmosaMMFs) | Painless360 | Practical tips — GPS setup, RTH "oh dear" switch, failsafe verification, auto-launch, buzzer |
 | 4 | [Building an AtomRC Dolphin with FC, GPS and Rx (2026)](https://www.youtube.com/watch?v=9tBNxs3MLgo) | Painless360 | Full hardware build with FC, GPS and receiver wiring, power connections, calibration |
-| 5 | [How I Maiden an INAV Model (2026)](https://www.youtube.com/watch?v=92ZveiEaSxk) | Painless360 | Maiden flight process — pre-flight checks, flight mode progression, first flight verification |
+| 5 | [How I Maiden an INAV Model (2026)](https://www.youtube.com/watch?v=92ZveiEaSxk) | Painless360 | Fixed-wing maiden — pre-flight checks, flight modes and first-flight verification. |
 
 ### Playlist
 
@@ -252,7 +254,7 @@ iNav is for when you want your quad to fly itself — waypoints, return-to-home,
 
 ## 10. Ardupilot — Advanced Autonomous & Commercial
 
-Ardupilot is the most capable flight controller firmware — used for mapping, surveying, research, and commercial applications. It's more complex than Betaflight/iNav but offers full autonomous mission planning, obstacle avoidance, and advanced failsafes.
+ArduPilot supports autonomous mission planning and advanced failsafes for uses such as mapping, surveying and research. Obstacle avoidance requires supported sensors and configuration.
 
 ### When to Use Ardupilot
 
@@ -310,17 +312,17 @@ Ardupilot is the most capable flight controller firmware — used for mapping, s
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [INAV vs Betaflight vs Ardupilot — Which Is Better?](https://www.youtube.com/watch?v=-NWmJpfxI0A) | Stones RC Channel | Direct three-way comparison — when each firmware is the right choice |
+| 1 | [INAV vs Betaflight vs Ardupilot — Which Is Better?](https://www.youtube.com/watch?v=-NWmJpfxI0A) | Stones RC Channel | Three-way firmware comparison for fixed-wing models. |
 
 ---
 
 ## 11. Tiny Whoop & Indoor Practice
 
-A tiny whoop (sub-25g brushless micro) is the cheapest, fastest way to practice acro indoors and develop muscle memory. Many pilots fly more whoop than 5" once they discover them.
+A tiny whoop is a small ducted quad for indoor practice. Weight varies by model.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [2023 Ultimate Guide to Tiny Whoops: Are you using the right stuff?](https://www.youtube.com/watch?v=lgeeR8TiuP0) | Joshua Bardwell | The current whoop ecosystem — frames, motors, batteries, props that actually work |
+| 1 | [2023 Ultimate Guide to Tiny Whoops: Are you using the right stuff?](https://www.youtube.com/watch?v=lgeeR8TiuP0) | Joshua Bardwell | 2023 background on frames, motors, batteries and props. For a September 2026 buying comparison, search Curly FPV for “Is There a BEST? \| Beginner Guide to Tinywhoop (Part 1)”. |
 | 2 | [The best Tiny Whoop parts and accessories are here!](https://www.youtube.com/watch?v=jRip8Hl-m4Y) | Joshua Bardwell | Curated parts list — what to actually buy for indoor whoop flying |
 | 3 | [The Best Whoop you can under $100.](https://www.youtube.com/watch?v=ccg55xebHio) | Drone Camps | Affordable BNF whoop comparison — direct buying advice for your first indoor quad |
 | 4 | [How to FPV (Part 4) Do I get a Mini Drone?](https://www.youtube.com/watch?v=V762b-7Omj0) | Mr Steele | Mr Steele's case for starting on a whoop — why it's the most underrated path |
@@ -332,7 +334,7 @@ A tiny whoop (sub-25g brushless micro) is the cheapest, fastest way to practice 
 
 ## 12. 7-Inch & Long Range Builds
 
-7-inch quads with Li-Ion packs are the standard for true long range (20-60+ km) — efficient cruise, big payload bay, room for full-power VTX. See [`7-INCH-LONG-RANGE.md`](./7-INCH-LONG-RANGE.md) for the matching build doc.
+The cruise examples in [`7-INCH-LONG-RANGE.md`](./7-INCH-LONG-RANGE.md) give an illustrative battery-limited radius of **12.5–21.3 km one way** and **25.0–42.7 km round trip**. Convert minutes to hours, multiply by cruise speed and divide by 2.5 for the one-way estimate (25 min at 75 km/h and 40 min at 80 km/h). Control and video link reach may be shorter. Open-category flight must stay within visual line of sight, and BVLOS requires an applicable Specific-category route.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
@@ -363,7 +365,7 @@ These videos cover the *technical and regulatory* side of flying beyond visual l
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [Can I Fly My Drone Beyond Visual Line of Sight?](https://www.youtube.com/watch?v=IQfpD9ky9yc) | UAV Coach | Plain-English BVLOS explainer — what it is, why it's regulated, how authorization works |
+| 1 | [Can I Fly My Drone Beyond Visual Line of Sight?](https://www.youtube.com/watch?v=IQfpD9ky9yc) | UAV Coach | November 2024 overview of U.S. FAA rules. For Denmark, start with the regulator guidance in Section 15. |
 | 2 | [Introduction to Doodle Labs' Mesh Rider Radios](https://www.youtube.com/watch?v=m-Nk8DHDpAE) | Doodle Labs | Vendor intro to the dominant mesh radio family for UAV — the core hardware concept |
 
 > **Coverage gap acknowledged:** Quality independent BVLOS / mesh-radio tutorials on YouTube are thin. Most authoritative content is vendor talks (Doodle Labs, Silvus, Microhard) or academic conference recordings. Search the channels listed in [`BVLOS-RELAY-DRONE.md`](./BVLOS-RELAY-DRONE.md) References section.
@@ -372,13 +374,13 @@ These videos cover the *technical and regulatory* side of flying beyond visual l
 
 ## 15. EU / Denmark Drone Regulations
 
-Read [`REGULATIONS.md`](./REGULATIONS.md) first — that's the authoritative reference for what you're allowed to fly in Denmark and the EU. These videos are supplemental.
+Start with Trafikstyrelsen and EASA below and use [`REGULATIONS.md`](./REGULATIONS.md) as a reading guide. In Denmark, Order 1649 applies through 31 December 2026. From 1 January 2027, adopted Order 1025 of 20 November 2026 applies. Under § 4, drones with at least one sensor and a take-off mass of at least 250 g must fly with active direct Remote ID throughout Denmark, subject to approved model-flying and test or practice area exemptions. Add-on equipment must meet Part 6 of the Annex to Delegated Regulation (EU) 2019/945. Under § 5, sensor-equipped drones under 250 g that otherwise have no Remote ID requirement may fly in flight-safety-critical or security-critical zones only with active direct Remote ID and a zone permit, or at an approved model-flying site.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [Everything about Drones in Open Category: A1, A2 & A3](https://www.youtube.com/watch?v=Dsa1ceFPhn8) | EU Drone Port™ | Explains the EASA Open category subcategories — what each lets you do |
+| 1 | [Everything about Drones in Open Category: A1, A2 & A3](https://www.youtube.com/watch?v=Dsa1ceFPhn8) | EU Drone Port™ | February 2023 introduction to A1, A2 and A3. It predates the end of the Open-category transition and Denmark's newer rules. |
 
-> **Coverage gap acknowledged:** Most YouTube drone-law content is US/FAA focused (Pilot Institute is excellent but Part 107 only). For EU/Denmark specifics, [`REGULATIONS.md`](./REGULATIONS.md) plus [droneregler.dk](https://www.droneregler.dk/) and [easa.europa.eu](https://www.easa.europa.eu/en/domains/civil-drones) are the authoritative sources.
+> For current rules, see the Danish regulator [Trafikstyrelsen](https://www.droneregler.dk/) and [EASA](https://www.easa.europa.eu/en/domains/civil-drones). The local [regulations guide](./REGULATIONS.md) links to the orders and explains how they apply to the build.
 
 ---
 
@@ -403,26 +405,26 @@ LiPos can catch fire if mishandled. This section is mandatory before you charge 
 | 1 | [How to keep LiPos from burning down your house (safe lipo charging)](https://www.youtube.com/watch?v=n3urBpFIBgY) | Joshua Bardwell | **The definitive LiPo safety video** — charging current, bags, fire risk, must-watch |
 | 2 | [RC Basics: Introduction to LIPO Batteries](https://www.youtube.com/watch?v=QdHjyk7fgc8) | Painless360 | Calm, structured intro — voltages, cells, S-counts, when to retire a pack |
 | 3 | [Ultimate LiPo battery charging guide! 2023. How to charge lipo battery](https://www.youtube.com/watch?v=4N4tlSfITqA) | UAVfutures | Stew's beginner-focused complement to Bardwell — storage charging, balance mode, C-rate basics |
-| 4 | [Parallel Charging \| CAN YOU MIX DIFFERENT mAh OF BATTERY](https://www.youtube.com/watch?v=AwqJOLzo59M) | Joshua Bardwell | Parallel charging done correctly — rules and pitfalls when you own 6+ packs |
-| 5 | [New ultimate parallel charge board does it all (XT30 and XT60, 2S-6S)](https://www.youtube.com/watch?v=HwUkkyUIOOk) | Joshua Bardwell | Modern parallel charge board hardware recommendation |
+| 4 | [Parallel Charging \| CAN YOU MIX DIFFERENT mAh OF BATTERY](https://www.youtube.com/watch?v=AwqJOLzo59M) | Joshua Bardwell | Advanced parallel charging. For beginner 1S setups, charge attended on independent channels with a matching connector and the pack's labeled voltage (4.20 V LiPo or 4.35 V LiHV). |
+| 5 | [New ultimate parallel charge board does it all (XT30 and XT60, 2S-6S)](https://www.youtube.com/watch?v=HwUkkyUIOOk) | Joshua Bardwell | Advanced 2021 parallel board review. Follow the board maker's limits for chemistry, cell count and voltage matching, and keep damaged packs off the board. |
 
 ---
 
 ## 18. GPS Rescue & Failsafe
 
-GPS Rescue brings your quad home if your radio link drops. Set this up BEFORE flying out of range. Pair with Oscar Liang's written guide ([Section 6 written guide #4](#written-guides-more-current-than-videos--updated-2025)).
+Verify your failsafe before the maiden with the props off. Betaflight Stage 2 Drop disarms and works on builds without GPS. If you choose GPS Rescue for RC loss, select it for Stage 2, verify a valid home position and safe return settings, then test Rescue on the switch in a controlled short-range flight within visual line of sight. VLOS rules still apply. Use the Betaflight GPS Rescue guide for your firmware and the [4.5 background in Section 6](#written-guides-more-current-than-videos--updated-2025).
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
-| 1 | [Betaflight 4.5 GPS Rescue Setup Guide](https://www.youtube.com/watch?v=Zytp-J14evo) | Joshua Bardwell | The current Bardwell GPS Rescue walkthrough — pairs with Oscar Liang's written guide |
-| 2 | [Betaflight 4.4 GPS Rescue - Can You Now Trust It ?](https://www.youtube.com/watch?v=puN6glQ8GsQ) | Mads Tech | Honest field test — when GPS Rescue works and when it doesn't |
-| 3 | [Betaflight 4.3 Failsafe Tab \| COMPLETE WALKTHROUGH PART 8](https://www.youtube.com/watch?v=Il965t3Yp8g) | Joshua Bardwell | Every failsafe setting tab-by-tab — the most thorough failsafe reference |
+| 1 | [Betaflight 4.5 GPS Rescue Setup Guide](https://www.youtube.com/watch?v=Zytp-J14evo) | Joshua Bardwell | Historical 4.5 walkthrough. Use version-matched docs for current setup. |
+| 2 | [Betaflight 4.4 GPS Rescue - Can You Now Trust It ?](https://www.youtube.com/watch?v=puN6glQ8GsQ) | Mads Tech | Historical field test on 4.4. |
+| 3 | [Betaflight 4.3 Failsafe Tab \| COMPLETE WALKTHROUGH PART 8](https://www.youtube.com/watch?v=Il965t3Yp8g) | Joshua Bardwell | Historical 4.3 walkthrough of failsafe settings. |
 
 ---
 
 ## 19. Antennas — Theory, Repair & Placement
 
-Antennas matter more than power for range. Polarization, placement, and clean coax connections are 80% of the link.
+Polarization, antenna placement and sound coax connections all affect link quality. Link-budget gains and losses add in dB.
 
 | # | Title | Channel | Why Watch |
 |---|-------|---------|-----------|
@@ -441,7 +443,7 @@ The goggle is the most expensive and most personal piece of FPV gear. Don't buy 
 |---|-------|---------|-----------|
 | 1 | [Best FPV Goggle 2023 Buyer's Guide // DJI v. HDZERO v. WALKSNAIL v. ANALOG](https://www.youtube.com/watch?v=TMOeIQ4VRX4) | Joshua Bardwell | The canonical "which goggle should I buy" video — still the framework everyone uses |
 | 2 | [Switch to HDZero in 2025? V2 Goggles Mega-Review!](https://www.youtube.com/watch?v=Ig4-c6SgmQY) | Joshua Bardwell | Most current Bardwell take — HDZero Goggle 2 deep dive in 2025 landscape |
-| 3 | [The BEST Fpv Goggles for 2026... But can you find them?](https://www.youtube.com/watch?v=YCN7q7zMbhk) | Drone Camps | 2026 picks — availability-aware recommendations |
+| 3 | [The BEST Fpv Goggles for 2026... But can you find them?](https://www.youtube.com/watch?v=YCN7q7zMbhk) | Drone Camps | Primarily an Orqa goggle review. |
 | 4 | [What Is Required To Use Headtracking With The DJI O4 Air Unit? DIY Head Tracking? - FPV Questions](https://www.youtube.com/watch?v=jp4DM6LWI8A) | Joshua Bardwell Livestream Clips | Head tracking on the current DJI stack — practical setup answer most pilots want |
 | 5 | [DJI N3 FPV Goggle Setup: Unboxing to binding](https://www.youtube.com/watch?v=1xluwfcn9B0) | Painless360 | Complete DJI goggles activation, firmware updates, binding, DVR settings |
 
@@ -471,7 +473,7 @@ Week 3-4:   Parts arrive → Watch build videos (Section 3) before starting
 Week 4-5:   Build the quad (re-watch Section 3 as you go)
 Week 5:     ELRS binding (Section 4) → Betaflight config (Section 6)
 Week 5:     FPV system setup (Section 5) → Goggles setup (Section 20)
-Week 5:     Failsafe + GPS Rescue (Section 18) — DO NOT FLY without this
+Week 5:     Verify failsafe with props off (Section 18) → flight-test optional GPS Rescue at short range
 Week 5-6:   First real flights (Section 7)
 Ongoing:    Watch inspiration (Section 8) and study cinematography (Section 21)
 After 1st crash: Repair & motor swap (Section 16)
@@ -484,13 +486,13 @@ Advanced:   BVLOS / mesh / relay concepts (Section 14, plus BVLOS-RELAY-DRONE.md
 
 ## Notes
 
-- **Videos age, written guides stay current.** Oscar Liang's guides (oscarliang.com) are updated regularly and should be your primary reference for Betaflight/ELRS configuration.
+- Match setup instructions to your Betaflight or ExpressLRS release. Keep experimental Betaflight waypoint missions in simulation while learning.
 - **Joshua Bardwell** is the single most useful channel for FPV education. Subscribe.
 - **Mr Steele's "How To FPV" series** (Parts 1-4) is the best intro to the hobby if you watch nothing else.
 - **Painless360** is the go-to for iNav, Ardupilot, and fixed-wing — his beginner series are updated yearly.
 - **Chris Rosser** covers both 5"/7" builds and Ardupilot tuning at a high level.
 - **UAVfutures** is the canonical channel for beginner soldering, batteries, and budget builds.
-- **Drone Camps** is excellent for current "what should I buy in 2025/2026" buyer's guides.
-- Some videos reference DJI O3 — the setup process for O4 is nearly identical.
+- **Drone Camps** covers individual products and buyer comparisons. Check the date and models covered.
+- Base DJI O4 and O4 Wide take 3.7–13.2 V and need a regulated rail on 4S or 6S builds (16.8 V and 25.2 V fully charged). O4 Pro takes 7.4–26.4 V. Check the exact unit's supply and mounting requirements when following an O3 video.
 - iNav and Ardupilot are "next level" — learn Betaflight first, then explore autonomy when ready.
-- All URLs verified June 2026. If a link dies, search the exact title on YouTube.
+- The original links were checked in June 2026. If a video link dies, search the exact title on YouTube.
